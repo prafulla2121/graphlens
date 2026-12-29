@@ -10,7 +10,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-API = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8104"
+API = "http://localhost:8104"  # resume after quota errors: build_index.py --resume
 DATA = Path(__file__).parent / "dataset"
 
 
@@ -28,7 +28,10 @@ def call(path: str, body: dict | None = None) -> dict:
 def main() -> None:
     manifest = json.loads((DATA / "manifest.json").read_text(encoding="utf-8"))
     texts = [(DATA / m["file"]).read_text(encoding="utf-8") for m in manifest]
-    print(call("/documents/texts", {"texts": texts, "file_sources": [m["file"] for m in manifest]}))
+    if "--resume" in sys.argv:
+        print(call("/documents/reprocess_failed", {}))
+    else:
+        print(call("/documents/texts", {"texts": texts, "file_sources": [m["file"] for m in manifest]}))
     while True:
         time.sleep(15)
         s = call("/documents/pipeline_status")

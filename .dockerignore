@@ -67,3 +67,6 @@ TODO.md
 .github
 .gitignore
 .pre-commit-config.yaml
+
+# GraphLens: the server config template is copied into the image
+!graphlens.env.example

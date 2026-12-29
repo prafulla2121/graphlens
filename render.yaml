@@ -1,0 +1,28 @@
+# Render Blueprint: GraphLens API on the free plan (sleeps after 15 min idle).
+services:
+  - type: web
+    name: graphlens-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile.graphlens
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY # optional fallback LLM
+        sync: false
+      - key: LANGFUSE_PUBLIC_KEY # optional tracing
+        sync: false
+      - key: LANGFUSE_SECRET_KEY
+        sync: false
+      - key: LANGFUSE_HOST
+        value: https://cloud.langfuse.com
+      - key: LIGHTRAG_API_KEY # write endpoints need it; reads are whitelisted
+        generateValue: true
+      - key: TOKEN_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://graphlens-prafulla.vercel.app,http://localhost:5173
+      - key: GRAPHLENS_DAILY_CAP
+        value: "20"

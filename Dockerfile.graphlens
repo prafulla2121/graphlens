@@ -1,0 +1,27 @@
+# GraphLens API image for Render free (512 MB). API only: the web UI is on Vercel.
+# The prebuilt index in graphlens/index ships inside the image, so the live
+# server only answers queries and never runs extraction.
+FROM python:3.12-slim-bookworm
+
+COPY --from=ghcr.io/astral-sh/uv:0.13.6 /uv /usr/local/bin/uv
+ENV PYTHONUNBUFFERED=1 PYTHONUTF8=1 PYTHONIOENCODING=utf-8
+
+WORKDIR /app
+COPY pyproject.toml setup.py README.md ./
+COPY lightrag-cli ./lightrag-cli
+COPY lightrag ./lightrag
+RUN uv pip install --system --no-cache ./lightrag-cli ".[api,observability]"
+
+# Tokenizer files fetched at build time, not on the first request.
+ENV TIKTOKEN_CACHE_DIR=/app/tiktoken
+RUN mkdir -p /app/tiktoken && (lightrag-download-cache --cache-dir /app/tiktoken || [ $? -eq 2 ])
+
+COPY graphlens.env.example ./.env
+COPY graphlens/index ./graphlens/index
+RUN mkdir -p graphlens/inputs && useradd -m -u 1000 app && chown -R app /app
+USER app
+
+ENV WORKING_DIR=/app/graphlens/index INPUT_DIR=/app/graphlens/inputs
+EXPOSE 8104
+# Render injects PORT; the .env value (8104) is the local default.
+CMD ["lightrag-server"]
