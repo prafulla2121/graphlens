@@ -28,6 +28,12 @@ from fastapi.responses import RedirectResponse
 from pathlib import Path
 from ascii_colors import ASCIIColors
 from fastapi.middleware.cors import CORSMiddleware
+from lightrag.api.graphlens import (
+    DailyCap,
+    DailyCapMiddleware,
+    create_compare_routes,
+    wrap_llm,
+)
 from contextlib import asynccontextmanager
 from dotenv import load_dotenv
 from lightrag.api.utils_api import (
@@ -1920,6 +1926,10 @@ def create_app(args):
     if body_limits is not None:
         app.add_middleware(BodyLimitMiddleware, api_prefix=api_prefix, **body_limits)
 
+    # GraphLens: per-IP daily query cap (added before CORS so a 429 is readable).
+    graphlens_cap = DailyCap(int(os.getenv("GRAPHLENS_DAILY_CAP", "0")))
+    app.add_middleware(DailyCapMiddleware, cap=graphlens_cap, api_prefix=api_prefix)
+
     # Add CORS middleware
     cors_origins = get_cors_origins()
     # Per the Fetch spec, the wildcard origin "*" and credentialed requests are
@@ -2128,7 +2138,8 @@ def create_app(args):
                 **kwargs,
             )
 
-        return optimized_gemini_model_complete
+        # GraphLens: Langfuse tracing + token counting + Groq fallback.
+        return wrap_llm(optimized_gemini_model_complete, args.llm_model)
 
     def create_llm_model_func(binding: str):
         """
@@ -2470,7 +2481,8 @@ def create_app(args):
                         **kwargs,
                     )
 
-                return role_gemini_complete
+                # GraphLens: same tracing + model chain for role-specific calls.
+                return wrap_llm(role_gemini_complete, role_model)
 
             from lightrag.llm.openai import openai_complete_if_cache
 
@@ -2766,6 +2778,9 @@ def create_app(args):
     app.include_router(create_document_routes(rag, doc_manager, api_key))
     app.include_router(create_query_routes(rag, api_key, args.top_k))
     app.include_router(create_graph_routes(rag, api_key))
+    app.include_router(
+        create_compare_routes(rag, get_combined_auth_dependency(api_key), graphlens_cap)
+    )
     # Public read-only customization surface — registered unconditionally:
     # without a bundle it answers 200 {"customized": false, ...}.
     app.include_router(
