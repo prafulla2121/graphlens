@@ -1,0 +1,182 @@
+[
+  {
+    "title": "ISRO",
+    "file": "ISRO.txt",
+    "url": "https://en.wikipedia.org/wiki/ISRO",
+    "revid": 1393862207,
+    "rev_timestamp": "2026-12-29T14:18:11Z",
+    "chars": 13981,
+    "truncated": true
+  },
+  {
+    "title": "Chandrayaan-1",
+    "file": "Chandrayaan_1.txt",
+    "url": "https://en.wikipedia.org/wiki/Chandrayaan-1",
+    "revid": 1387987670,
+    "rev_timestamp": "2026-11-26T07:00:51Z",
+    "chars": 13717,
+    "truncated": true
+  },
+  {
+    "title": "Chandrayaan-2",
+    "file": "Chandrayaan_2.txt",
+    "url": "https://en.wikipedia.org/wiki/Chandrayaan-2",
+    "revid": 1391264734,
+    "rev_timestamp": "2026-12-13T08:27:18Z",
+    "chars": 11916,
+    "truncated": true
+  },
+  {
+    "title": "Chandrayaan-3",
+    "file": "Chandrayaan_3.txt",
+    "url": "https://en.wikipedia.org/wiki/Chandrayaan-3",
+    "revid": 1393890181,
+    "rev_timestamp": "2026-12-29T17:58:34Z",
+    "chars": 13554,
+    "truncated": true
+  },
+  {
+    "title": "Mars Orbiter Mission",
+    "file": "Mars_Orbiter_Mission.txt",
+    "url": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission",
+    "revid": 1392527517,
+    "rev_timestamp": "2026-12-20T14:30:16Z",
+    "chars": 13321,
+    "truncated": true
+  },
+  {
+    "title": "Aditya-L1",
+    "file": "Aditya_L1.txt",
+    "url": "https://en.wikipedia.org/wiki/Aditya-L1",
+    "revid": 1393613034,
+    "rev_timestamp": "2026-12-28T00:23:14Z",
+    "chars": 12579,
+    "truncated": true
+  },
+  {
+    "title": "Gaganyaan",
+    "file": "Gaganyaan.txt",
+    "url": "https://en.wikipedia.org/wiki/Gaganyaan",
+    "revid": 1393877862,
+    "rev_timestamp": "2026-12-29T16:21:17Z",
+    "chars": 13207,
+    "truncated": true
+  },
+  {
+    "title": "AstroSat",
+    "file": "AstroSat.txt",
+    "url": "https://en.wikipedia.org/wiki/AstroSat",
+    "revid": 1390881362,
+    "rev_timestamp": "2026-12-11T08:51:21Z",
+    "chars": 13791,
+    "truncated": true
+  },
+  {
+    "title": "XPoSat",
+    "file": "XPoSat.txt",
+    "url": "https://en.wikipedia.org/wiki/XPoSat",
+    "revid": 1388169064,
+    "rev_timestamp": "2026-11-26T22:03:14Z",
+    "chars": 8069,
+    "truncated": true
+  },
+  {
+    "title": "Polar Satellite Launch Vehicle",
+    "file": "Polar_Satellite_Launch_Vehicle.txt",
+    "url": "https://en.wikipedia.org/wiki/Polar_Satellite_Launch_Vehicle",
+    "revid": 1391876446,
+    "rev_timestamp": "2026-12-16T12:15:45Z",
+    "chars": 13973,
+    "truncated": true
+  },
+  {
+    "title": "Geosynchronous Satellite Launch Vehicle",
+    "file": "Geosynchronous_Satellite_Launch_Vehicle.txt",
+    "url": "https://en.wikipedia.org/wiki/Geosynchronous_Satellite_Launch_Vehicle",
+    "revid": 1391900020,
+    "rev_timestamp": "2026-12-16T15:56:59Z",
+    "chars": 7857,
+    "truncated": true
+  },
+  {
+    "title": "LVM3",
+    "file": "LVM3.txt",
+    "url": "https://en.wikipedia.org/wiki/LVM3",
+    "revid": 1391869096,
+    "rev_timestamp": "2026-12-16T11:03:45Z",
+    "chars": 12609,
+    "truncated": true
+  },
+  {
+    "title": "Small Satellite Launch Vehicle",
+    "file": "Small_Satellite_Launch_Vehicle.txt",
+    "url": "https://en.wikipedia.org/wiki/Small_Satellite_Launch_Vehicle",
+    "revid": 1392339642,
+    "rev_timestamp": "2026-12-19T04:55:42Z",
+    "chars": 7480,
+    "truncated": true
+  },
+  {
+    "title": "SpaDeX",
+    "file": "SpaDeX.txt",
+    "url": "https://en.wikipedia.org/wiki/SpaDeX",
+    "revid": 1393860616,
+    "rev_timestamp": "2026-12-29T14:05:42Z",
+    "chars": 13986,
+    "truncated": true
+  },
+  {
+    "title": "NISAR (satellite)",
+    "file": "NISAR_satellite.txt",
+    "url": "https://en.wikipedia.org/wiki/NISAR_(satellite)",
+    "revid": 1393522033,
+    "rev_timestamp": "2026-12-27T10:38:32Z",
+    "chars": 7523,
+    "truncated": true
+  },
+  {
+    "title": "Aryabhata (satellite)",
+    "file": "Aryabhata_satellite.txt",
+    "url": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+    "revid": 1358218454,
+    "rev_timestamp": "2026-06-07T09:42:03Z",
+    "chars": 2057,
+    "truncated": true
+  },
+  {
+    "title": "NavIC",
+    "file": "NavIC.txt",
+    "url": "https://en.wikipedia.org/wiki/NavIC",
+    "revid": 1391615730,
+    "rev_timestamp": "2026-12-15T06:39:38Z",
+    "chars": 11993,
+    "truncated": true
+  },
+  {
+    "title": "Satish Dhawan Space Centre",
+    "file": "Satish_Dhawan_Space_Centre.txt",
+    "url": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre",
+    "revid": 1393522618,
+    "rev_timestamp": "2026-12-27T10:48:38Z",
+    "chars": 12243,
+    "truncated": true
+  },
+  {
+    "title": "Vikram Sarabhai",
+    "file": "Vikram_Sarabhai.txt",
+    "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+    "revid": 1393703524,
+    "rev_timestamp": "2026-12-28T15:56:45Z",
+    "chars": 12333,
+    "truncated": true
+  },
+  {
+    "title": "Satish Dhawan",
+    "file": "Satish_Dhawan.txt",
+    "url": "https://en.wikipedia.org/wiki/Satish_Dhawan",
+    "revid": 1371994696,
+    "rev_timestamp": "2026-08-29T19:29:43Z",
+    "chars": 6517,
+    "truncated": true
+  }
+]

@@ -1,0 +1,100 @@
+Mars Orbiter Mission
+
+Mars Orbiter Mission (MOM), unofficially known as Mangalyaan (Sanskrit: Maṅgala 'Mars', Yāna 'Craft, Vehicle'), is a space probe orbiting Mars since 24 September 2014. It was launched on 5 November 2013 by the Indian Space Research Organisation (ISRO). It was India's first interplanetary mission and it made ISRO the fourth space agency to achieve Mars orbit, after Soviet space program, NASA, and the European Space Agency. It made India the first Asian nation to reach Martian orbit. It also made ISRO the first national space agency, and the second space agency overall after the European Space Agency's Mars Express in 2003, to succeed on its maiden attempt. Unlike the European mission, which launched on a Roscosmos Soyuz-FG/Fregat rocket, ISRO was the first to achieve a maiden-attempt success using an indigenously developed propulsion system.
+The Mars Orbiter Mission probe lifted off from the First Launch Pad at Satish Dhawan Space Centre (Sriharikota Range SHAR), Andhra Pradesh, using a Polar Satellite Launch Vehicle (PSLV) rocket C25 at 09:08 (UTC) on 5 November 2013. The launch window was approximately 20 days long and started on 28 October 2013. The MOM probe spent about a month in Earth orbit, where it made a series of seven apogee-raising orbital maneuver before trans-Mars injection on 30 November 2013 (UTC). After a 298-day transit to Mars, it was put into Mars orbit on 24 September 2014.
+The mission was a technology demonstrator project to develop the technologies for designing, planning, management, and operations of an interplanetary mission. It carried five scientific instruments. The spacecraft was monitored from the Spacecraft Control Centre at ISRO Telemetry, Tracking and Command Network (ISTRAC) in Bengaluru with support from the Indian Deep Space Network (IDSN) antennae at Bengaluru, Karnataka.
+On 2 October 2022, it was reported that the orbiter had irrecoverably lost communications with Earth after entering a seven-hour eclipse period in April 2022 that it was not designed to survive. The following day, ISRO released a statement that all attempts to revive MOM had failed and officially declared it dead. The loss of fuel preventing the attitude adjustment of the spacecraft required to sustain battery power to the probe's instruments had been discussed at an ISRO conference on September 27 commemorating the spacecraft's eight-year anniversary of insertion into Mars orbit.
+
+
+== History ==
+In November 2008, the first public acknowledgement of an uncrewed mission to Mars was announced by then-ISRO chairman G. Madhavan Nair. The MOM mission concept began with a feasibility study in 2010 by the Indian Institute of Space Science and Technology after the launch of lunar satellite Chandrayaan-1 in 2008. Prime Minister Manmohan Singh approved the project on 3 August 2012, after ISRO completed ₹125 crore (US$13 million) of required studies for the orbiter. The total project cost may be up to ₹454 crore (US$49 million). The satellite costs ₹153 crore (US$16 million) and the rest of the budget has been attributed to ground stations and relay upgrades that will be used for other ISRO projects.
+Assembly of the PSLV-XL launch vehicle, designated C25, started on 5 August 2013. The mounting of the five scientific instruments was completed at U. R. Rao Satellite Centre, Bengaluru, and the finished spacecraft was shipped to Sriharikota on 2 October 2013 for integration to the PSLV-XL launch vehicle. The satellite's development was fast-tracked and completed in a record 15 months, partly due to using a modified and  reconfigured Chandrayaan-2 orbiter bus, when the initial concept of the mission was cancelled following Russia backing out of the spacecraft, forcing a delay to the Chandrayaan-2 mission. 
+Despite the US federal government shutdown, NASA reaffirmed on 5 October 2013 it would provide communications and navigation support to the mission "with their Deep Space Network facilities.".The space agency had planned the launch on 28 October 2013 but was postponed to 5 November following the delay in ISRO's spacecraft tracking ships to take up pre-determined positions due to poor weather in the Pacific Ocean. Launch opportunities for a fuel-saving Hohmann transfer orbit occur every 26 months, in this case the next two would be in 2016 and 2018.
+During a meeting on 30 September 2014, NASA and ISRO officials signed an agreement to establish a pathway for future joint missions to explore Mars. One of the working group's objectives will be to explore potential coordinated observations and science analysis between the MAVEN orbiter and MOM, as well as other current and future Mars missions.
+On 2 October 2022, it was reported that the orbiter had irrecoverably lost communications with Earth after entering long eclipse period in April 2022 that it was not designed to survive. At the time of communications loss it was unknown whether the probe had lost power or inadvertently realigned its Earth-facing antenna during automatic maneuvers.
+
+
+=== Team ===
+Some of the scientists of ISRO and engineers involved in the mission include:
+
+K. Radhakrishnan led as Chairman ISRO.
+Mylswamy Annadurai was the Programme Director and was in charge of the overall project, budget management as well as direction for spacecraft configuration, schedule and resources.
+V Kesava Raju was the Mars Orbiter Mission Director.
+Subbiah Arunan was the Project Director at the Mars Orbiter Mission.
+BS Kiran was the Associate Project Director of Flight Dynamics.
+V Koteswara Rao was the ISRO scientific secretary.
+Chandradathan was the Director of the Liquid Propulsion System.
+R.Satish was the Deputy Project Director of Spacecraft Mechanical Systems.
+K.Suresh was the Deputy Project Director of Spacecraft Electrical Systems
+Moumita Dutta was the Project manager of the Mars Orbiter Mission.
+Nandini Harinath was the Deputy Operations Director of Navigation.
+Ritu Karidhal was the Deputy Operations Director of Navigation.
+B Jayakumar was an Associate Project Director at the PSLV programme which was responsible for testing the rocket systems.
+S Ramakrishnan was the Director who helped in the development of the liquid propulsion system of the PSLV launcher.
+P. Kunhikrishnan was the Project Director in the PSLV programme. He was also a Mission director of the PSLV-C25/Mars Orbiter Mission.
+A. S. Kiran Kumar was the Director of the Satellite Application Centre, who later went on to be the Chairman ISRO after this, when the team studied the Mard.
+M. Y. S. Prasad is the Director at Satish Dhawan Space Centre. He was also the chairman of the Launch Authorisation Board.
+MS Pannirselvam was the Chief General Manager at the Sriharikota Rocket port and was tasked to maintain launch schedules.
+S. K. Shivakumar was the Director at the ISRO Satellite Centre. He was also a Project Director for the Indian Deep Space Network. Mars Orbiter Mission is the product of ISRO Satellite Centre (ISAC). He spearheaded the task of conceptualization, design and realization of the unique spacecraft MOM. He ingeniously planned to realize the spacecraft in a record time of 15 months.
+
+
+== Cost ==
+
+The total cost of the mission was approximately ₹450 Crore (US$73 million), making it the least-expensive Mars mission to date. The low cost of the mission was ascribed by ISRO chairman K. Radhakrishnan to various factors, including a "modular approach", few ground tests and long working days (18 to 20 hours) for scientists. BBC's Jonathan Amos specified lower worker costs, home-grown technologies, simpler design, and a significantly less complicated payload than NASA's MAVEN. Prime Minister Narendra Modi said that the mission cost just ₹7/km, cheaper than a ₹10/km auto ride in Ahmedabad and less than the film Gravity.
+
+
+== Mission objectives ==
+The primary objective of the mission is to develop the technologies required for designing, planning, management and operations of an interplanetary mission. The secondary objective is to explore Mars's surface features, morphology, mineralogy and Martian atmosphere using indigenous scientific instruments.
+The main objectives are to develop the technologies required for designing, planning, management and operations of an interplanetary mission comprising the following major tasks:
+
+Orbit manoeuvres to transfer the spacecraft from Earth-centred orbit to heliocentric trajectory and finally, capture into Martian orbit
+Development of force models and algorithms for orbit and attitude (orientation) computations and analysis
+Navigation in all phases
+Maintain the spacecraft in all phases of the mission
+Meeting power, communications, thermal and payload operation requirements
+Incorporate autonomous features to handle contingency situations
+
+
+=== Scientific objectives ===
+The scientific objectives deal with the following major aspects:
+
+Exploration of Mars surface features by studying the morphology, topography and mineralogy
+Study the constituents of Martian atmosphere including methane and CO2 using remote sensing techniques
+Study the dynamics of the upper atmosphere of Mars, effects of solar wind and radiation and the escape of volatiles to outer space
+The mission would also provide multiple opportunities to observe the Martian moon Phobos and also offer an opportunity to identify and re-estimate the orbits of asteroids seen during the Martian Transfer Trajectory. The spacecraft also provided the first views ever of the far side of Martian Moon Deimos.
+
+
+=== Studies ===
+In May–June 2015 Indian scientists got an opportunity to study the Solar Corona during the Mars conjunction when earth and Mars are on the opposite sides of the sun. During this period the S band waves emitted by MOM were transmitted through the Solar Corona that extends millions of kms into space. This event helped scientists study the Solar surface and regions where temperature changed abruptly.
+
+
+== Spacecraft design ==
+
+Mass: The lift-off mass was 1,337.2 kg (2,948 lb), including 852 kg (1,878 lb) of propellant.
+Bus: The spacecraft's bus is a modified I-1 K structure and propulsion hardware configuration, similar to Chandrayaan-1, India's lunar orbiter that operated from 2008 to 2009, with specific improvements and upgrades needed for a Mars mission. The satellite structure is constructed of an aluminium and composite fibre reinforced plastic (CFRP) sandwich construction.
+Power: Electric power is generated by three solar array panels of 1.8 m × 1.4 m (5 ft 11 in × 4 ft 7 in) each (7.56 m2 (81.4 sq ft) total), for a maximum of 840 watts of power generation in Mars orbit. Electricity is stored in a 36 Ah Lithium-ion battery.
+Propulsion: A liquid fuel engine with a thrust of 440 newtons (99 lbf) is used for orbit raising and insertion into Mars orbit. The orbiter also has eight 22-newton (4.9 lbf) thrusters for attitude control (orientation). Its propellant mass at launch was 852 kg (1,878 lb).
+Attitude and Orbit Control System: Maneuvering system that includes electronics with a MAR31750 processor, two star sensors, a solar panel Sun sensor, a coarse analog Sun sensor, four reaction wheels, and the primary propulsion system.
+Antennae: Low gain antenna, mid gain antenna, and high gain antenna.
+
+
+== Scientific instruments ==
+
+The 15 kg (33 lb) scientific payload consists of five instruments:
+
+
+== Telemetry and command ==
+
+The ISRO Telemetry, Tracking and Command Network performed navigation and tracking operations for the launch with ground stations at Sriharikota and Port Blair in India, Brunei and Biak in Indonesia, and after the spacecraft's apogee became more than 100,000 km, an 18 m (59 ft) and a 32 m (105 ft) diameter antenna of the Indian Deep Space Network were utilised. The 18 m (59 ft) dish antenna was used for communication with the craft until April 2014, after which the larger 32 m (105 ft) antenna was used. NASA's Deep Space Network is providing position data through its three stations located in Canberra, Madrid and Goldstone on the US West Coast during the non-visible period of ISRO's network. The South African National Space Agency's (SANSA) Hartebeesthoek (HBK) ground station is also providing satellite tracking, telemetry and command services.
+
+
+=== Communications ===
+Communications are handled by two 230-watt TWTAs and two coherent transponders. The antenna array consists of a low-gain antenna, a medium-gain antenna and a high-gain antenna. The high-gain antenna system is based on a single 2.2-metre (7 ft 3 in) reflector illuminated by a feed at S-band. It is used to transmit and receive the telemetry, tracking, commanding and data to and from the Indian Deep Space Network.
+
+
+== Mission profile ==
+
+
+=== Launch ===
+
+ISRO originally intended to launch MOM with its Geosynchronous Satellite Launch Vehicle (GSLV), but the GSLV failed twice in 2010 and still had issues with its cryogenic engine. Waiting for the new batch of rockets would have delayed the MOM for at least three years, so ISRO opted to switch to the less-powerful Polar Satellite Launch Vehicle (PSLV). Since it was not powerful enough to place MOM on a direct-to-Mars trajectory, the spacecraft was launched into a highly elliptical Earth orbit and used its own thrusters over multiple perigee burns (to take advantage of the Oberth effect) to place itself on a trans-Mars trajectory.
