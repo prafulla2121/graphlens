@@ -2,7 +2,7 @@ import { useState, useCallback, useEffect, useRef } from 'react'
 import ThemeProvider from '@/components/ThemeProvider'
 import TabVisibilityProvider from '@/contexts/TabVisibilityProvider'
 import StatusIndicator from '@/components/status/StatusIndicator'
-import { SiteInfo } from '@/lib/constants'
+import { SiteInfo, DEMO_MODE } from '@/lib/constants'
 import { entryHomeHref } from '@/lib/pathPrefix'
 import { useBackendState, useAuthStore } from '@/stores/state'
 import { useSettingsStore } from '@/stores/settings'
@@ -16,11 +16,14 @@ import {
   wasVersionCheckedThisPageLoad
 } from '@/lib/versionCheckCache'
 import SiteHeader from '@/features/SiteHeader'
-import { ZapIcon } from 'lucide-react'
+import GraphLensMark from '@/components/icons/GraphLensMark'
+import WakeNotice from '@/components/status/WakeNotice'
 
 import GraphViewer from '@/features/GraphViewer'
 import DocumentManager from '@/features/DocumentManager'
 import RetrievalView from '@/features/RetrievalView'
+import ExploreView from '@/features/graphlens/ExploreView'
+import CompareView from '@/features/graphlens/CompareView'
 
 import { Tabs, TabsContent } from '@/components/ui/Tabs'
 import ErrorBoundary from '@/components/ErrorBoundary'
@@ -30,7 +33,10 @@ import { webuiAuthMode } from '@/lib/webuiAuthMode'
 function App() {
   const enableHealthCheck = useSettingsStore.use.enableHealthCheck()
   const currentTab = useSettingsStore.use.currentTab()
-  const [initializing, setInitializing] = useState(true) // Add initializing state
+  // Demo mode never blocks on the backend: the free-tier server may be asleep.
+  const [initializing, setInitializing] = useState(!DEMO_MODE)
+  // The Documents tab does not exist in demo mode; an old saved choice lands on Explore.
+  const tab = DEMO_MODE && currentTab === 'documents' ? 'explore' : currentTab
   // Bumped by the cross-tab identity watch: remounting the retrieval view
   // drops the live session state that belonged to the previous identity.
   const identityEpoch = useIdentityEpochStore((s) => s.epoch)
@@ -110,7 +116,7 @@ function App() {
       }
 
       try {
-        setInitializing(true); // Start initialization
+        if (!DEMO_MODE) setInitializing(true); // Start initialization
 
         // Get version info
         const token = localStorage.getItem('LIGHTRAG-API-TOKEN');
@@ -173,7 +179,7 @@ function App() {
                 {/* Document-relative brand link — resolves to this entry's own
                     root (see SiteHeader / entryHomeHref). */}
                 <a href={entryHomeHref(window.location.pathname)} className="flex items-center gap-2">
-                  <ZapIcon className="size-4 text-emerald-400" aria-hidden="true" />
+                  <GraphLensMark className="size-5" />
                   <span className="font-bold md:inline-block">{SiteInfo.name}</span>
                 </a>
               </div>
@@ -199,17 +205,29 @@ function App() {
           // Main content after initialization
           <main className="flex h-screen w-screen overflow-hidden">
             <Tabs
-              defaultValue={currentTab}
+              value={tab}
               className="!m-0 flex grow flex-col !p-0 overflow-hidden"
               onValueChange={handleTabChange}
             >
               <SiteHeader />
               <div className="relative grow">
-                <TabsContent value="documents" className="absolute top-0 right-0 bottom-0 left-0 overflow-auto">
+                <TabsContent value="explore" className="absolute top-0 right-0 bottom-0 left-0 overflow-hidden">
                   <ErrorBoundary>
-                    <DocumentManager />
+                    <ExploreView />
                   </ErrorBoundary>
                 </TabsContent>
+                <TabsContent value="compare" className="absolute top-0 right-0 bottom-0 left-0 overflow-hidden">
+                  <ErrorBoundary>
+                    <CompareView />
+                  </ErrorBoundary>
+                </TabsContent>
+                {!DEMO_MODE && (
+                  <TabsContent value="documents" className="absolute top-0 right-0 bottom-0 left-0 overflow-auto">
+                    <ErrorBoundary>
+                      <DocumentManager />
+                    </ErrorBoundary>
+                  </TabsContent>
+                )}
                 <TabsContent value="knowledge-graph" className="absolute top-0 right-0 bottom-0 left-0 overflow-hidden">
                   <ErrorBoundary>
                     <GraphViewer />
@@ -223,6 +241,7 @@ function App() {
               </div>
             </Tabs>
             {enableHealthCheck && <StatusIndicator />}
+            {enableHealthCheck && <WakeNotice />}
           </main>
         )}
       </TabVisibilityProvider>

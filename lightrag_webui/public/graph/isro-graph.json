@@ -1,0 +1,1013 @@
+{
+ "meta": {
+  "generated_at": "2026-12-30T00:00:00Z",
+  "nodes": 43,
+  "links": 71,
+  "fixture": true
+ },
+ "sources": {
+  "ISRO.txt": {
+   "title": "Indian Space Research Organisation",
+   "url": "https://en.wikipedia.org/wiki/Indian_Space_Research_Organisation"
+  },
+  "Chandrayaan_1.txt": {
+   "title": "Chandrayaan-1",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan-1"
+  },
+  "Chandrayaan_2.txt": {
+   "title": "Chandrayaan-2",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan-2"
+  },
+  "Chandrayaan_3.txt": {
+   "title": "Chandrayaan-3",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+  },
+  "Mars_Orbiter_Mission.txt": {
+   "title": "Mars Orbiter Mission",
+   "url": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+  },
+  "Aditya_L1.txt": {
+   "title": "Aditya-L1",
+   "url": "https://en.wikipedia.org/wiki/Aditya-L1"
+  },
+  "PSLV.txt": {
+   "title": "Polar Satellite Launch Vehicle",
+   "url": "https://en.wikipedia.org/wiki/Polar_Satellite_Launch_Vehicle"
+  },
+  "LVM3.txt": {
+   "title": "LVM3",
+   "url": "https://en.wikipedia.org/wiki/LVM3"
+  },
+  "GSLV.txt": {
+   "title": "Geosynchronous Satellite Launch Vehicle",
+   "url": "https://en.wikipedia.org/wiki/Geosynchronous_Satellite_Launch_Vehicle"
+  },
+  "Vikram_Sarabhai.txt": {
+   "title": "Vikram Sarabhai",
+   "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai"
+  },
+  "Satish_Dhawan_Space_Centre.txt": {
+   "title": "Satish Dhawan Space Centre",
+   "url": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre"
+  },
+  "AstroSat.txt": {
+   "title": "AstroSat",
+   "url": "https://en.wikipedia.org/wiki/AstroSat"
+  },
+  "Gaganyaan.txt": {
+   "title": "Gaganyaan",
+   "url": "https://en.wikipedia.org/wiki/Gaganyaan"
+  },
+  "NavIC.txt": {
+   "title": "NavIC",
+   "url": "https://en.wikipedia.org/wiki/Indian_Regional_Navigation_Satellite_System"
+  }
+ },
+ "nodes": [
+  {
+   "id": "ISRO",
+   "type": "Organization",
+   "description": "Indian Space Research Organisation, the national space agency of India, headquartered in Bengaluru.",
+   "degree": 19,
+   "files": [
+    "ISRO.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Indian Space Research Organisation, the national space agency of India, headquartered in Bengaluru. This passage stands in for the source chunk about ISRO; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Chandrayaan-1",
+   "type": "Event",
+   "description": "India's first lunar probe (2008); its Moon Mineralogy Mapper helped confirm water molecules on the Moon.",
+   "degree": 5,
+   "files": [
+    "Chandrayaan_1.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] India's first lunar probe (2008); its Moon Mineralogy Mapper helped confirm water molecules on the Moon. This passage stands in for the source chunk about Chandrayaan-1; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Chandrayaan-2",
+   "type": "Event",
+   "description": "Second lunar mission (2019) with an orbiter, the Vikram lander and the Pragyan rover; the lander was lost during descent.",
+   "degree": 7,
+   "files": [
+    "Chandrayaan_2.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Second lunar mission (2019) with an orbiter, the Vikram lander and the Pragyan rover; the lander was lost during descent. This passage stands in for the source chunk about Chandrayaan-2; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Chandrayaan-3",
+   "type": "Event",
+   "description": "Lunar mission that made India the first country to soft-land near the lunar south pole, on 23 August 2023.",
+   "degree": 11,
+   "files": [
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Lunar mission that made India the first country to soft-land near the lunar south pole, on 23 August 2023. This passage stands in for the source chunk about Chandrayaan-3; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Mars Orbiter Mission",
+   "type": "Event",
+   "description": "Also called Mangalyaan; India's first interplanetary mission, reaching Mars orbit in 2014 on its first attempt.",
+   "degree": 6,
+   "files": [
+    "Mars_Orbiter_Mission.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Also called Mangalyaan; India's first interplanetary mission, reaching Mars orbit in 2014 on its first attempt. This passage stands in for the source chunk about Mars Orbiter Mission; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Aditya-L1",
+   "type": "Event",
+   "description": "India's first solar observatory mission, placed in a halo orbit around the Sun-Earth L1 point.",
+   "degree": 5,
+   "files": [
+    "Aditya_L1.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] India's first solar observatory mission, placed in a halo orbit around the Sun-Earth L1 point. This passage stands in for the source chunk about Aditya-L1; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Gaganyaan",
+   "type": "Event",
+   "description": "Planned Indian crewed orbital spaceflight programme.",
+   "degree": 2,
+   "files": [
+    "Gaganyaan.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Planned Indian crewed orbital spaceflight programme. This passage stands in for the source chunk about Gaganyaan; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "AstroSat",
+   "type": "Artifact",
+   "description": "India's first dedicated multi-wavelength space observatory, launched in 2015.",
+   "degree": 2,
+   "files": [
+    "AstroSat.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] India's first dedicated multi-wavelength space observatory, launched in 2015. This passage stands in for the source chunk about AstroSat; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "NavIC",
+   "type": "Artifact",
+   "description": "Indian regional satellite navigation system covering India and surrounding region.",
+   "degree": 2,
+   "files": [
+    "NavIC.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Indian regional satellite navigation system covering India and surrounding region. This passage stands in for the source chunk about NavIC; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "PSLV",
+   "type": "Artifact",
+   "description": "Polar Satellite Launch Vehicle, ISRO's four-stage medium-lift launcher.",
+   "degree": 4,
+   "files": [
+    "PSLV.txt",
+    "Chandrayaan_1.txt",
+    "Mars_Orbiter_Mission.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Polar Satellite Launch Vehicle, ISRO's four-stage medium-lift launcher. This passage stands in for the source chunk about PSLV; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "PSLV-XL",
+   "type": "Artifact",
+   "description": "Extended configuration of PSLV with six larger strap-on boosters.",
+   "degree": 5,
+   "files": [
+    "PSLV.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Extended configuration of PSLV with six larger strap-on boosters. This passage stands in for the source chunk about PSLV-XL; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "GSLV Mk II",
+   "type": "Artifact",
+   "description": "Geosynchronous launch vehicle with an indigenous cryogenic upper stage.",
+   "degree": 3,
+   "files": [
+    "GSLV.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Geosynchronous launch vehicle with an indigenous cryogenic upper stage. This passage stands in for the source chunk about GSLV Mk II; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "LVM3",
+   "type": "Artifact",
+   "description": "Launch Vehicle Mark-3, ISRO's heaviest operational rocket, also used for Chandrayaan-2 and Chandrayaan-3.",
+   "degree": 6,
+   "files": [
+    "LVM3.txt",
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Launch Vehicle Mark-3, ISRO's heaviest operational rocket, also used for Chandrayaan-2 and Chandrayaan-3. This passage stands in for the source chunk about LVM3; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Vikram lander",
+   "type": "Artifact",
+   "description": "Lander module named after Vikram Sarabhai; flown on Chandrayaan-2 and again on Chandrayaan-3.",
+   "degree": 6,
+   "files": [
+    "Chandrayaan_2.txt",
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Lander module named after Vikram Sarabhai; flown on Chandrayaan-2 and again on Chandrayaan-3. This passage stands in for the source chunk about Vikram lander; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Pragyan rover",
+   "type": "Artifact",
+   "description": "Six-wheeled solar-powered lunar rover carried by the Vikram lander.",
+   "degree": 2,
+   "files": [
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Six-wheeled solar-powered lunar rover carried by the Vikram lander. This passage stands in for the source chunk about Pragyan rover; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Chandrayaan-2 orbiter",
+   "type": "Artifact",
+   "description": "Orbiter of Chandrayaan-2, still operating in lunar orbit and used as a communications relay.",
+   "degree": 2,
+   "files": [
+    "Chandrayaan_2.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Orbiter of Chandrayaan-2, still operating in lunar orbit and used as a communications relay. This passage stands in for the source chunk about Chandrayaan-2 orbiter; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Propulsion module",
+   "type": "Artifact",
+   "description": "Chandrayaan-3 module that carried the lander to lunar orbit and hosts the SHAPE payload.",
+   "degree": 1,
+   "files": [
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Chandrayaan-3 module that carried the lander to lunar orbit and hosts the SHAPE payload. This passage stands in for the source chunk about Propulsion module; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Moon Impact Probe",
+   "type": "Artifact",
+   "description": "Probe released by Chandrayaan-1 that impacted near Shackleton crater.",
+   "degree": 1,
+   "files": [
+    "Chandrayaan_1.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Probe released by Chandrayaan-1 that impacted near Shackleton crater. This passage stands in for the source chunk about Moon Impact Probe; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Moon Mineralogy Mapper",
+   "type": "Artifact",
+   "description": "NASA-supplied imaging spectrometer flown on Chandrayaan-1.",
+   "degree": 3,
+   "files": [
+    "Chandrayaan_1.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] NASA-supplied imaging spectrometer flown on Chandrayaan-1. This passage stands in for the source chunk about Moon Mineralogy Mapper; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "VELC",
+   "type": "Artifact",
+   "description": "Visible Emission Line Coronagraph, the main payload of Aditya-L1.",
+   "degree": 1,
+   "files": [
+    "Aditya_L1.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Visible Emission Line Coronagraph, the main payload of Aditya-L1. This passage stands in for the source chunk about VELC; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "ChaSTE",
+   "type": "Artifact",
+   "description": "Chandra's Surface Thermophysical Experiment on the Vikram lander, measuring lunar soil temperature.",
+   "degree": 1,
+   "files": [
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Chandra's Surface Thermophysical Experiment on the Vikram lander, measuring lunar soil temperature. This passage stands in for the source chunk about ChaSTE; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "LIBS",
+   "type": "Artifact",
+   "description": "Laser Induced Breakdown Spectroscope on Pragyan that detected sulphur near the south pole.",
+   "degree": 2,
+   "files": [
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Laser Induced Breakdown Spectroscope on Pragyan that detected sulphur near the south pole. This passage stands in for the source chunk about LIBS; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Vikram Sarabhai",
+   "type": "Person",
+   "description": "Physicist regarded as the father of the Indian space programme and founder of ISRO.",
+   "degree": 4,
+   "files": [
+    "Vikram_Sarabhai.txt",
+    "ISRO.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Physicist regarded as the father of the Indian space programme and founder of ISRO. This passage stands in for the source chunk about Vikram Sarabhai; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Satish Dhawan",
+   "type": "Person",
+   "description": "Aerospace engineer and ISRO chairman (1972-1984); the main spaceport is named after him.",
+   "degree": 2,
+   "files": [
+    "ISRO.txt",
+    "Satish_Dhawan_Space_Centre.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Aerospace engineer and ISRO chairman (1972-1984); the main spaceport is named after him. This passage stands in for the source chunk about Satish Dhawan; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "A. P. J. Abdul Kalam",
+   "type": "Person",
+   "description": "Project director of SLV-3 at ISRO, later President of India.",
+   "degree": 1,
+   "files": [
+    "ISRO.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Project director of SLV-3 at ISRO, later President of India. This passage stands in for the source chunk about A. P. J. Abdul Kalam; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "S. Somanath",
+   "type": "Person",
+   "description": "ISRO chairman during the Chandrayaan-3 and Aditya-L1 launches.",
+   "degree": 2,
+   "files": [
+    "Chandrayaan_3.txt",
+    "Aditya_L1.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] ISRO chairman during the Chandrayaan-3 and Aditya-L1 launches. This passage stands in for the source chunk about S. Somanath; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "K. Radhakrishnan",
+   "type": "Person",
+   "description": "ISRO chairman during the Mars Orbiter Mission.",
+   "degree": 1,
+   "files": [
+    "Mars_Orbiter_Mission.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] ISRO chairman during the Mars Orbiter Mission. This passage stands in for the source chunk about K. Radhakrishnan; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Satish Dhawan Space Centre",
+   "type": "Location",
+   "description": "ISRO spaceport on Sriharikota island, Andhra Pradesh.",
+   "degree": 7,
+   "files": [
+    "Satish_Dhawan_Space_Centre.txt",
+    "PSLV.txt",
+    "LVM3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] ISRO spaceport on Sriharikota island, Andhra Pradesh. This passage stands in for the source chunk about Satish Dhawan Space Centre; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Sriharikota",
+   "type": "Location",
+   "description": "Barrier island on the east coast of India that hosts the spaceport.",
+   "degree": 1,
+   "files": [
+    "Satish_Dhawan_Space_Centre.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Barrier island on the east coast of India that hosts the spaceport. This passage stands in for the source chunk about Sriharikota; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Bengaluru",
+   "type": "Location",
+   "description": "City in Karnataka where ISRO headquarters is located.",
+   "degree": 1,
+   "files": [
+    "ISRO.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] City in Karnataka where ISRO headquarters is located. This passage stands in for the source chunk about Bengaluru; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Thumba",
+   "type": "Location",
+   "description": "Fishing village near Thiruvananthapuram where India launched its first sounding rocket in 1963.",
+   "degree": 2,
+   "files": [
+    "Vikram_Sarabhai.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Fishing village near Thiruvananthapuram where India launched its first sounding rocket in 1963. This passage stands in for the source chunk about Thumba; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Lunar south pole",
+   "type": "Location",
+   "description": "Polar region of the Moon with permanently shadowed craters that may hold water ice.",
+   "degree": 5,
+   "files": [
+    "Chandrayaan_3.txt",
+    "Chandrayaan_2.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Polar region of the Moon with permanently shadowed craters that may hold water ice. This passage stands in for the source chunk about Lunar south pole; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Shiv Shakti point",
+   "type": "Location",
+   "description": "Name given to the Chandrayaan-3 landing site.",
+   "degree": 2,
+   "files": [
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Name given to the Chandrayaan-3 landing site. This passage stands in for the source chunk about Shiv Shakti point; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Moon",
+   "type": "NaturalObject",
+   "description": "Earth's natural satellite, target of the Chandrayaan series.",
+   "degree": 4,
+   "files": [
+    "Chandrayaan_1.txt",
+    "Chandrayaan_2.txt",
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Earth's natural satellite, target of the Chandrayaan series. This passage stands in for the source chunk about Moon; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Mars",
+   "type": "NaturalObject",
+   "description": "Fourth planet from the Sun, studied by the Mars Orbiter Mission.",
+   "degree": 1,
+   "files": [
+    "Mars_Orbiter_Mission.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Fourth planet from the Sun, studied by the Mars Orbiter Mission. This passage stands in for the source chunk about Mars; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Sun",
+   "type": "NaturalObject",
+   "description": "Star at the centre of the Solar System, observed by Aditya-L1.",
+   "degree": 1,
+   "files": [
+    "Aditya_L1.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Star at the centre of the Solar System, observed by Aditya-L1. This passage stands in for the source chunk about Sun; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Lagrange point L1",
+   "type": "Location",
+   "description": "Sun-Earth Lagrange point about 1.5 million km from Earth.",
+   "degree": 1,
+   "files": [
+    "Aditya_L1.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Sun-Earth Lagrange point about 1.5 million km from Earth. This passage stands in for the source chunk about Lagrange point L1; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Water on the Moon",
+   "type": "Concept",
+   "description": "Evidence of hydroxyl and water molecules on the lunar surface.",
+   "degree": 1,
+   "files": [
+    "Chandrayaan_1.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Evidence of hydroxyl and water molecules on the lunar surface. This passage stands in for the source chunk about Water on the Moon; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Soft landing",
+   "type": "Method",
+   "description": "Controlled descent that sets a lander down without damage.",
+   "degree": 2,
+   "files": [
+    "Chandrayaan_3.txt",
+    "Chandrayaan_2.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Controlled descent that sets a lander down without damage. This passage stands in for the source chunk about Soft landing; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Cryogenic engine",
+   "type": "Method",
+   "description": "Rocket engine using liquid hydrogen and liquid oxygen, used on GSLV and LVM3 upper stages.",
+   "degree": 2,
+   "files": [
+    "GSLV.txt",
+    "LVM3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Rocket engine using liquid hydrogen and liquid oxygen, used on GSLV and LVM3 upper stages. This passage stands in for the source chunk about Cryogenic engine; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "NASA",
+   "type": "Organization",
+   "description": "United States space agency; partner on Chandrayaan-1 payloads and deep-space tracking.",
+   "degree": 2,
+   "files": [
+    "Chandrayaan_1.txt",
+    "Mars_Orbiter_Mission.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] United States space agency; partner on Chandrayaan-1 payloads and deep-space tracking. This passage stands in for the source chunk about NASA; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Indian Deep Space Network",
+   "type": "Organization",
+   "description": "ISRO ground antenna network at Byalalu used to track deep-space missions.",
+   "degree": 3,
+   "files": [
+    "Mars_Orbiter_Mission.txt",
+    "Chandrayaan_3.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] ISRO ground antenna network at Byalalu used to track deep-space missions. This passage stands in for the source chunk about Indian Deep Space Network; the real export will contain the original Wikipedia text."
+  },
+  {
+   "id": "Physical Research Laboratory",
+   "type": "Organization",
+   "description": "Research institute in Ahmedabad founded by Vikram Sarabhai.",
+   "degree": 1,
+   "files": [
+    "Vikram_Sarabhai.txt"
+   ],
+   "excerpt": "[DEV FIXTURE] Research institute in Ahmedabad founded by Vikram Sarabhai. This passage stands in for the source chunk about Physical Research Laboratory; the real export will contain the original Wikipedia text."
+  }
+ ],
+ "links": [
+  {
+   "source": "ISRO",
+   "target": "Chandrayaan-1",
+   "keywords": "developed",
+   "description": "ISRO developed and operated Chandrayaan-1.",
+   "weight": 1
+  },
+  {
+   "source": "ISRO",
+   "target": "Chandrayaan-2",
+   "keywords": "developed",
+   "description": "ISRO developed Chandrayaan-2.",
+   "weight": 1
+  },
+  {
+   "source": "ISRO",
+   "target": "Chandrayaan-3",
+   "keywords": "developed",
+   "description": "ISRO developed Chandrayaan-3.",
+   "weight": 1
+  },
+  {
+   "source": "ISRO",
+   "target": "Mars Orbiter Mission",
+   "keywords": "developed",
+   "description": "ISRO built and flew the Mars Orbiter Mission.",
+   "weight": 1
+  },
+  {
+   "source": "ISRO",
+   "target": "Aditya-L1",
+   "keywords": "developed",
+   "description": "Aditya-L1 is an ISRO mission.",
+   "weight": 1
+  },
+  {
+   "source": "ISRO",
+   "target": "Gaganyaan",
+   "keywords": "leads programme",
+   "description": "ISRO leads the Gaganyaan crewed programme.",
+   "weight": 1
+  },
+  {
+   "source": "ISRO",
+   "target": "AstroSat",
+   "keywords": "built",
+   "description": "AstroSat was built by ISRO.",
+   "weight": 0.8
+  },
+  {
+   "source": "ISRO",
+   "target": "NavIC",
+   "keywords": "operates",
+   "description": "ISRO operates the NavIC constellation.",
+   "weight": 0.8
+  },
+  {
+   "source": "ISRO",
+   "target": "PSLV",
+   "keywords": "designed",
+   "description": "PSLV was designed by ISRO.",
+   "weight": 1
+  },
+  {
+   "source": "ISRO",
+   "target": "LVM3",
+   "keywords": "designed",
+   "description": "LVM3 was designed by ISRO.",
+   "weight": 1
+  },
+  {
+   "source": "ISRO",
+   "target": "GSLV Mk II",
+   "keywords": "designed",
+   "description": "GSLV was designed by ISRO.",
+   "weight": 0.8
+  },
+  {
+   "source": "ISRO",
+   "target": "Bengaluru",
+   "keywords": "headquartered in",
+   "description": "ISRO headquarters is in Bengaluru.",
+   "weight": 0.6
+  },
+  {
+   "source": "ISRO",
+   "target": "Satish Dhawan Space Centre",
+   "keywords": "operates spaceport",
+   "description": "ISRO launches from Satish Dhawan Space Centre.",
+   "weight": 1
+  },
+  {
+   "source": "ISRO",
+   "target": "Indian Deep Space Network",
+   "keywords": "operates",
+   "description": "ISRO runs the Indian Deep Space Network.",
+   "weight": 0.7
+  },
+  {
+   "source": "Vikram Sarabhai",
+   "target": "ISRO",
+   "keywords": "founded",
+   "description": "Vikram Sarabhai founded ISRO in 1969.",
+   "weight": 1
+  },
+  {
+   "source": "Vikram Sarabhai",
+   "target": "Physical Research Laboratory",
+   "keywords": "founded",
+   "description": "Sarabhai founded PRL in Ahmedabad.",
+   "weight": 0.8
+  },
+  {
+   "source": "Vikram Sarabhai",
+   "target": "Thumba",
+   "keywords": "chose launch site",
+   "description": "Sarabhai picked Thumba for the first sounding rocket launch.",
+   "weight": 0.7
+  },
+  {
+   "source": "Vikram lander",
+   "target": "Vikram Sarabhai",
+   "keywords": "named after",
+   "description": "The Vikram lander is named after Vikram Sarabhai.",
+   "weight": 1
+  },
+  {
+   "source": "Satish Dhawan",
+   "target": "ISRO",
+   "keywords": "chaired",
+   "description": "Satish Dhawan was ISRO chairman from 1972.",
+   "weight": 0.8
+  },
+  {
+   "source": "Satish Dhawan Space Centre",
+   "target": "Satish Dhawan",
+   "keywords": "named after",
+   "description": "The spaceport was renamed after Satish Dhawan in 2002.",
+   "weight": 0.9
+  },
+  {
+   "source": "Satish Dhawan Space Centre",
+   "target": "Sriharikota",
+   "keywords": "located on",
+   "description": "The spaceport sits on Sriharikota island.",
+   "weight": 1
+  },
+  {
+   "source": "A. P. J. Abdul Kalam",
+   "target": "ISRO",
+   "keywords": "worked at",
+   "description": "Kalam led the SLV-3 project at ISRO.",
+   "weight": 0.7
+  },
+  {
+   "source": "S. Somanath",
+   "target": "ISRO",
+   "keywords": "chaired",
+   "description": "S. Somanath served as ISRO chairman.",
+   "weight": 0.7
+  },
+  {
+   "source": "S. Somanath",
+   "target": "Chandrayaan-3",
+   "keywords": "led agency during",
+   "description": "Somanath was chairman when Chandrayaan-3 landed.",
+   "weight": 0.6
+  },
+  {
+   "source": "K. Radhakrishnan",
+   "target": "Mars Orbiter Mission",
+   "keywords": "led agency during",
+   "description": "Radhakrishnan was chairman during MOM.",
+   "weight": 0.6
+  },
+  {
+   "source": "Chandrayaan-1",
+   "target": "PSLV-XL",
+   "keywords": "launched by",
+   "description": "Chandrayaan-1 was launched on PSLV-C11 in the XL configuration.",
+   "weight": 1
+  },
+  {
+   "source": "PSLV-XL",
+   "target": "PSLV",
+   "keywords": "variant of",
+   "description": "PSLV-XL is a variant of PSLV.",
+   "weight": 1
+  },
+  {
+   "source": "Mars Orbiter Mission",
+   "target": "PSLV-XL",
+   "keywords": "launched by",
+   "description": "MOM launched on PSLV-C25 (XL).",
+   "weight": 1
+  },
+  {
+   "source": "AstroSat",
+   "target": "PSLV-XL",
+   "keywords": "launched by",
+   "description": "AstroSat launched on PSLV-C30.",
+   "weight": 0.9
+  },
+  {
+   "source": "Aditya-L1",
+   "target": "PSLV-XL",
+   "keywords": "launched by",
+   "description": "Aditya-L1 launched on PSLV-C57.",
+   "weight": 1
+  },
+  {
+   "source": "NavIC",
+   "target": "PSLV",
+   "keywords": "launched by",
+   "description": "Most NavIC satellites were launched on PSLV.",
+   "weight": 0.7
+  },
+  {
+   "source": "Chandrayaan-2",
+   "target": "LVM3",
+   "keywords": "launched by",
+   "description": "Chandrayaan-2 launched on GSLV Mk III (LVM3) M1.",
+   "weight": 1
+  },
+  {
+   "source": "Chandrayaan-3",
+   "target": "LVM3",
+   "keywords": "launched by",
+   "description": "Chandrayaan-3 launched on LVM3-M4 on 14 July 2023.",
+   "weight": 1
+  },
+  {
+   "source": "Gaganyaan",
+   "target": "LVM3",
+   "keywords": "human-rated launcher",
+   "description": "A human-rated LVM3 will carry Gaganyaan.",
+   "weight": 0.8
+  },
+  {
+   "source": "LVM3",
+   "target": "Cryogenic engine",
+   "keywords": "uses",
+   "description": "LVM3 uses the CE-20 cryogenic upper stage.",
+   "weight": 0.7
+  },
+  {
+   "source": "GSLV Mk II",
+   "target": "Cryogenic engine",
+   "keywords": "uses",
+   "description": "GSLV uses an indigenous cryogenic stage.",
+   "weight": 0.7
+  },
+  {
+   "source": "PSLV",
+   "target": "Satish Dhawan Space Centre",
+   "keywords": "launched from",
+   "description": "PSLV flies from Sriharikota.",
+   "weight": 0.9
+  },
+  {
+   "source": "LVM3",
+   "target": "Satish Dhawan Space Centre",
+   "keywords": "launched from",
+   "description": "LVM3 flies from the second launch pad at Sriharikota.",
+   "weight": 0.9
+  },
+  {
+   "source": "GSLV Mk II",
+   "target": "Satish Dhawan Space Centre",
+   "keywords": "launched from",
+   "description": "GSLV flies from Sriharikota.",
+   "weight": 0.7
+  },
+  {
+   "source": "Chandrayaan-3",
+   "target": "Satish Dhawan Space Centre",
+   "keywords": "launched from",
+   "description": "Chandrayaan-3 lifted off from Sriharikota.",
+   "weight": 0.8
+  },
+  {
+   "source": "Chandrayaan-3",
+   "target": "Vikram lander",
+   "keywords": "carried",
+   "description": "Chandrayaan-3 carried a new Vikram lander.",
+   "weight": 1
+  },
+  {
+   "source": "Chandrayaan-3",
+   "target": "Propulsion module",
+   "keywords": "includes",
+   "description": "The propulsion module carried the lander to lunar orbit.",
+   "weight": 0.9
+  },
+  {
+   "source": "Chandrayaan-2",
+   "target": "Vikram lander",
+   "keywords": "carried",
+   "description": "Chandrayaan-2 carried the first Vikram lander.",
+   "weight": 0.9
+  },
+  {
+   "source": "Chandrayaan-2",
+   "target": "Chandrayaan-2 orbiter",
+   "keywords": "includes",
+   "description": "Chandrayaan-2 included an orbiter.",
+   "weight": 0.9
+  },
+  {
+   "source": "Chandrayaan-2 orbiter",
+   "target": "Chandrayaan-3",
+   "keywords": "relay for",
+   "description": "The Chandrayaan-2 orbiter relayed data for Chandrayaan-3.",
+   "weight": 0.7
+  },
+  {
+   "source": "Vikram lander",
+   "target": "Pragyan rover",
+   "keywords": "deployed",
+   "description": "Vikram deployed the Pragyan rover onto the surface.",
+   "weight": 1
+  },
+  {
+   "source": "Vikram lander",
+   "target": "ChaSTE",
+   "keywords": "hosts payload",
+   "description": "ChaSTE flew on the Vikram lander.",
+   "weight": 0.8
+  },
+  {
+   "source": "Pragyan rover",
+   "target": "LIBS",
+   "keywords": "hosts payload",
+   "description": "LIBS is a Pragyan payload.",
+   "weight": 0.8
+  },
+  {
+   "source": "LIBS",
+   "target": "Lunar south pole",
+   "keywords": "detected sulphur at",
+   "description": "LIBS confirmed sulphur near the south pole.",
+   "weight": 0.8
+  },
+  {
+   "source": "Chandrayaan-3",
+   "target": "Lunar south pole",
+   "keywords": "landed near",
+   "description": "Chandrayaan-3 landed near the lunar south pole.",
+   "weight": 1
+  },
+  {
+   "source": "Vikram lander",
+   "target": "Shiv Shakti point",
+   "keywords": "landed at",
+   "description": "The landing site was named Shiv Shakti point.",
+   "weight": 0.9
+  },
+  {
+   "source": "Shiv Shakti point",
+   "target": "Lunar south pole",
+   "keywords": "located in",
+   "description": "Shiv Shakti point lies in the south polar region.",
+   "weight": 0.7
+  },
+  {
+   "source": "Chandrayaan-3",
+   "target": "Soft landing",
+   "keywords": "achieved",
+   "description": "Chandrayaan-3 achieved a soft landing.",
+   "weight": 0.9
+  },
+  {
+   "source": "Chandrayaan-2",
+   "target": "Soft landing",
+   "keywords": "attempted",
+   "description": "Chandrayaan-2 attempted a soft landing in 2019.",
+   "weight": 0.7
+  },
+  {
+   "source": "Chandrayaan-2",
+   "target": "Lunar south pole",
+   "keywords": "targeted",
+   "description": "Chandrayaan-2 targeted a site near the south pole.",
+   "weight": 0.7
+  },
+  {
+   "source": "Chandrayaan-1",
+   "target": "Moon",
+   "keywords": "orbited",
+   "description": "Chandrayaan-1 orbited the Moon.",
+   "weight": 0.8
+  },
+  {
+   "source": "Chandrayaan-2",
+   "target": "Moon",
+   "keywords": "explores",
+   "description": "Chandrayaan-2 explores the Moon.",
+   "weight": 0.7
+  },
+  {
+   "source": "Chandrayaan-3",
+   "target": "Moon",
+   "keywords": "landed on",
+   "description": "Chandrayaan-3 landed on the Moon.",
+   "weight": 0.8
+  },
+  {
+   "source": "Lunar south pole",
+   "target": "Moon",
+   "keywords": "region of",
+   "description": "The south pole is a region of the Moon.",
+   "weight": 0.6
+  },
+  {
+   "source": "Chandrayaan-1",
+   "target": "Moon Impact Probe",
+   "keywords": "released",
+   "description": "Chandrayaan-1 released the Moon Impact Probe.",
+   "weight": 0.8
+  },
+  {
+   "source": "Chandrayaan-1",
+   "target": "Moon Mineralogy Mapper",
+   "keywords": "carried",
+   "description": "Chandrayaan-1 carried NASA's M3.",
+   "weight": 0.8
+  },
+  {
+   "source": "Moon Mineralogy Mapper",
+   "target": "NASA",
+   "keywords": "supplied by",
+   "description": "M3 was supplied by NASA.",
+   "weight": 0.7
+  },
+  {
+   "source": "Moon Mineralogy Mapper",
+   "target": "Water on the Moon",
+   "keywords": "found evidence of",
+   "description": "M3 data showed water molecules on the Moon.",
+   "weight": 0.9
+  },
+  {
+   "source": "Mars Orbiter Mission",
+   "target": "Mars",
+   "keywords": "orbited",
+   "description": "MOM entered Mars orbit on 24 September 2014.",
+   "weight": 1
+  },
+  {
+   "source": "Mars Orbiter Mission",
+   "target": "Indian Deep Space Network",
+   "keywords": "tracked by",
+   "description": "IDSN tracked MOM.",
+   "weight": 0.6
+  },
+  {
+   "source": "Mars Orbiter Mission",
+   "target": "NASA",
+   "keywords": "tracking support",
+   "description": "NASA's Deep Space Network supported MOM.",
+   "weight": 0.5
+  },
+  {
+   "source": "Chandrayaan-3",
+   "target": "Indian Deep Space Network",
+   "keywords": "tracked by",
+   "description": "IDSN tracked Chandrayaan-3.",
+   "weight": 0.6
+  },
+  {
+   "source": "Aditya-L1",
+   "target": "Lagrange point L1",
+   "keywords": "orbits",
+   "description": "Aditya-L1 sits in a halo orbit around L1.",
+   "weight": 1
+  },
+  {
+   "source": "Aditya-L1",
+   "target": "Sun",
+   "keywords": "studies",
+   "description": "Aditya-L1 studies the solar corona.",
+   "weight": 0.9
+  },
+  {
+   "source": "Aditya-L1",
+   "target": "VELC",
+   "keywords": "carries",
+   "description": "VELC is the main Aditya-L1 payload.",
+   "weight": 0.8
+  },
+  {
+   "source": "Thumba",
+   "target": "ISRO",
+   "keywords": "early launch site of",
+   "description": "Thumba was the cradle of the Indian space programme.",
+   "weight": 0.5
+  }
+ ]
+}

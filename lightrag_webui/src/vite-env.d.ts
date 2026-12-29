@@ -29,6 +29,9 @@ interface ImportMetaEnv {
   /** Browser-visible API prefix to simulate in dev. Must match the backend's
    *  `LIGHTRAG_API_PREFIX` if a real prefixed backend is being proxied to. */
   readonly VITE_DEV_API_PREFIX?: string
+
+  /** `"false"` turns the read-only demo mode off (default on). */
+  readonly VITE_DEMO_MODE?: string
 }
 
 interface ImportMeta {

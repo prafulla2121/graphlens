@@ -8,8 +8,8 @@
   },
   "header": {
     "documents": "Documents",
-    "knowledgeGraph": "Knowledge Graph",
-    "retrieval": "Retrieval",
+    "knowledgeGraph": "Live graph",
+    "retrieval": "Ask",
     "apiDocs": "API Documentation",
     "projectRepository": "Project Repository",
     "appSettings": "Settings",

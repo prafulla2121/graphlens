@@ -15,6 +15,10 @@
  */
 import { GlobalRegistrator } from '@happy-dom/global-registrator'
 
+// Upstream tests exercise the full (non-demo) WebUI. Bun's import.meta.env is
+// process.env, so this must be set before any app module is evaluated.
+process.env.VITE_DEMO_MODE ??= 'false'
+
 GlobalRegistrator.register({
   // Both are read by application code (entryHomeHref, healthCheck, the
   // settings store's persisted origin). A blank about:blank URL would make

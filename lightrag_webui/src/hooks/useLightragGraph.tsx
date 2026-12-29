@@ -655,7 +655,9 @@ const useLightrangeGraph = () => {
               fetchSignature
             )
             lastFetchSignatureRef.current = fetchSignature
-            toast.error(
+            // Demo: the free-tier server is often asleep; only interrupt
+            // someone who is actually looking at the live graph.
+            if (!Constants.DEMO_MODE || useSettingsStore.getState().currentTab === 'knowledge-graph') toast.error(
               t(
                 'graphPanel.fetchRetriesExhausted',
                 'Failed to load graph data. Use refresh to try again.'

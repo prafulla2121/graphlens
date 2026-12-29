@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next'
 import { GitBranchPlus, Scissors, Lock } from 'lucide-react'
 import EditablePropertyRow from './EditablePropertyRow'
 import { getPropertyNameTranslation } from './propertyNames'
+import { DEMO_MODE } from '@/lib/constants'
 
 /**
  * Component that view properties of elements in graph.
@@ -208,7 +209,7 @@ const PropertyRow = ({
   }
 
   // Use EditablePropertyRow for editable fields (description, entity_id and entity_type)
-  if (isEditable && (name === 'description' || name === 'entity_id' || name === 'entity_type'  || name === 'keywords')) {
+  if (!DEMO_MODE && isEditable && (name === 'description' || name === 'entity_id' || name === 'entity_type'  || name === 'keywords')) {
     return (
       <EditablePropertyRow
         name={name}

@@ -10,6 +10,7 @@ import {
 import { toast, Toaster } from 'sonner'
 import i18n from '@/i18n'
 import App from './App'
+import { DEMO_MODE } from '@/lib/constants'
 import LoginPage from '@/features/LoginPage'
 import ThemeProvider from '@/components/ThemeProvider'
 import MigrationErrorScreen from '@/components/MigrationErrorScreen'
@@ -17,7 +18,9 @@ import WebUIAuthBoundary from '@/components/WebUIAuthBoundary'
 
 const AppContent = () => {
   const [initializing, setInitializing] = useState(true)
-  const { isAuthenticated } = useAuthStore()
+  // Demo mode: the server runs without accounts, so the app never waits on
+  // or redirects to login (it may be asleep on a free tier).
+  const isAuthenticated = useAuthStore((s) => s.isAuthenticated) || DEMO_MODE
   const navigate = useNavigate()
 
   // Set navigate function for navigation service

@@ -4,6 +4,7 @@ import { getAuthStatus } from '@/api/lightrag'
 import { useAuthStore } from '@/stores/state'
 import { useWebUIAuthStore } from '@/stores/webuiAuth'
 import Button from '@/components/ui/Button'
+import { DEMO_MODE } from '@/lib/constants'
 
 /** Discover capabilities before either entry mounts protected screens or probes. */
 export default function WebUIAuthBoundary({ children }: { children: ReactNode }) {
@@ -32,6 +33,8 @@ export default function WebUIAuthBoundary({ children }: { children: ReactNode })
     if (mode === 'account' && isGuest) useAuthStore.getState().logout()
   }, [mode, isGuest])
 
+  // Read-only demo: discovery runs in the background; an asleep server must not block the UI.
+  if (DEMO_MODE) return children
   if (checking || (mode === 'account' && isGuest)) {
     return <main role="status" className="p-8">{t('webuiAuth.checking')}</main>
   }

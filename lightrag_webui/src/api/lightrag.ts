@@ -467,7 +467,7 @@ axiosInstance.interceptors.request.use((config) => {
  * error that must not trip its circuit breaker), and a plain Error left them
  * unable to tell a 404 from a network failure.
  */
-export type HttpRequestError = Error & { status?: number }
+export type HttpRequestError = Error & { status?: number; data?: unknown }
 
 export const toHttpRequestError = (
   status: number,
@@ -479,6 +479,7 @@ export const toHttpRequestError = (
     `${status} ${statusText}\n${JSON.stringify(data)}\n${url}`
   ) as HttpRequestError
   error.status = status
+  error.data = data
   return error
 }
 
@@ -1368,4 +1369,33 @@ export const getDocumentsPaginatedWithTimeout = (
         reject(error)
       })
   })
+}
+
+// ========== GraphLens: Normal RAG vs Graph RAG ==========
+
+export type CompareSide = {
+  mode: string
+  label: string
+  answer: string
+  latency_ms: number
+  tokens?: { prompt?: number; completion?: number; total?: number }
+  context?: {
+    entities?: { entity_name: string; entity_type?: string; description?: string }[]
+    relationships?: { src_id: string; tgt_id: string; description?: string; keywords?: string }[]
+    chunks?: { content: string; file_path?: string; reference_id?: string }[]
+  }
+  references?: { reference_id: string; file_path: string }[]
+}
+
+export type CompareResponse = {
+  query: string
+  results: CompareSide[]
+  quota?: { limit: number; remaining: number }
+}
+
+/** Runs the same question through vector-only and graph retrieval (POST /compare). */
+export const compareQuery = async (query: string, signal?: AbortSignal): Promise<CompareResponse> => {
+  // Two LLM answers plus a possible cold start of the free-tier server.
+  const response = await axiosInstance.post('/compare', { query }, { timeout: 180_000, signal })
+  return response.data
 }

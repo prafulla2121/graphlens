@@ -2,7 +2,15 @@ import { ButtonVariantType } from '@/components/ui/Button'
 import { normalizeApiPrefix } from '@/lib/pathPrefix'
 import { getRuntimeApiPrefix } from '@/lib/runtimeConfig'
 
-export const backendBaseUrl = normalizeApiPrefix(getRuntimeApiPrefix())
+// An absolute VITE_BACKEND_URL (e.g. the Vercel build, API on another origin)
+// wins in production builds; dev keeps using it only as the proxy target.
+const absoluteBackendUrl = import.meta.env.PROD && /^https?:\/\//.test(import.meta.env.VITE_BACKEND_URL ?? '')
+  ? import.meta.env.VITE_BACKEND_URL.replace(/\/+$/, '')
+  : ''
+export const backendBaseUrl = absoluteBackendUrl || normalizeApiPrefix(getRuntimeApiPrefix())
+
+/** Read-only public demo: hides documents and every write/edit action. Build-time, default on. */
+export const DEMO_MODE = import.meta.env.VITE_DEMO_MODE !== 'false'
 
 export const controlButtonVariant: ButtonVariantType = 'ghost'
 
@@ -99,9 +107,10 @@ export const supportedFileTypes = {
 }
 
 export const SiteInfo = {
-  name: 'LightRAG',
+  name: 'GraphLens',
   home: '/',
-  github: 'https://github.com/HKUDS/LightRAG'
+  github: 'https://github.com/prafulla2121/graphlens',
+  upstream: 'https://github.com/HKUDS/LightRAG'
 }
 
 // --- Graph layout performance thresholds ------------------------------------
