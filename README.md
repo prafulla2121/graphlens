@@ -8,7 +8,7 @@ over it. One click runs the same question through **normal vector RAG** and
 **graph RAG** side by side, with the retrieved context for each, so you can see
 *why* one answer is better.
 
-- Live demo: **https://graphlens-prafulla.vercel.app** (API on Render free tier: the first question after idle takes ~30-60 s to wake the server)
+- Live demo: **https://graphlens-prafulla.vercel.app** (the Explore graph works now; the API on Render free tier is not deployed yet, so Compare and Ask show a friendly error until it is, see [DEPLOY.md](DEPLOY.md))
 - Built on [LightRAG](https://github.com/HKUDS/LightRAG) (MIT), see [what I added](#built-on-lightrag--what-i-added)
 
 ![Explore: the 3D knowledge graph](docs/media/explore.png)
@@ -17,7 +17,23 @@ over it. One click runs the same question through **normal vector RAG** and
 
 ## Eval results
 
-Eval in progress: the index build is waiting on the Gemini free-tier embedding quota. Real numbers will be added here; none are estimated.
+**Not run yet.** The questions, judge and gate are ready (`graphlens/eval/`), but the
+index build stopped at 7 of 20 articles (285 entities, 284 relations) when the
+Gemini free tier's 1,000 embeddings/day for `gemini-embedding-001` ran out. The
+LLM extraction work done so far is cached in the index, so the next run resumes
+where it stopped. No numbers are shown until the eval has really run.
+
+Steps once the quota resets (midnight US Pacific):
+
+```bash
+uv run lightrag-server &                 # with .env from graphlens.env.example
+python graphlens/build_index.py --resume # finish the 13 remaining articles
+python graphlens/export_graph.py         # refresh the 3D graph JSON
+python graphlens/eval/eval.py answer     # 30 questions through /compare
+# hand-label 10 pairs in graphlens/eval/hand_check.json BEFORE judging
+python graphlens/eval/eval.py judge && python graphlens/eval/eval.py report
+# set graphlens/eval/gate.json from the baseline, then: python graphlens/eval/eval.py gate
+```
 
 ## Architecture
 
@@ -100,8 +116,9 @@ Tests: `uv pip install pytest pytest-asyncio && uv run pytest tests` and, in
 - **Everything runs on free tiers**: Vercel Hobby (UI), Render free (API, 512 MB,
   sleeps after 15 min idle, ~30-60 s cold start), Gemini API free tier (LLM and
   embeddings), optional Groq and Langfuse Hobby. No card on file anywhere.
-- **Memory**: the API server with the index loaded measured **~253 MB RSS** locally
-  (Windows, Python 3.12), well under Render's 512 MB.
+- **Memory**: the API server with the current (partial) index loaded measured
+  **~253 MB RSS** idle locally (Windows, Python 3.12), under Render's 512 MB.
+  Re-measure under query load once the full index is built.
 - **Gemini free quotas are per model and small**: on this key, 20 requests/day for
   `gemini-2.5-flash-lite` and 1,000 embedding texts/day (100/min) for
   `gemini-embedding-001`. That is why answers use `gemma-4-26b-a4b-it` with a

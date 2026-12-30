@@ -103,3 +103,6 @@ memory-bank
 
 # runtime lock files of the shipped index
 graphlens/index/.*.lock
+
+# local agent tooling output
+.planning/

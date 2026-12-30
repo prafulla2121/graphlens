@@ -1,5 +1,14 @@
 # Deploying GraphLens (free tiers only)
 
+## Status (2026-12-30)
+
+- Web UI: deployed to https://graphlens-prafulla.vercel.app (Explore works from the static graph).
+- API on Render: **not deployed**, `RENDER_API_KEY` was empty. Run step 1 below.
+- Index: **7 of 20 articles** built; stopped on the Gemini embedding daily quota
+  (1,000/day). Before deploying the API, finish it (README "Eval results" has the
+  commands), commit `graphlens/index/` and the new `isro-graph.json`, then deploy.
+- GitHub secret `GEMINI_API_KEY` for the optional live-eval job: not set yet (step 3).
+
 Two pieces:
 
 | Piece | Where | Cost |

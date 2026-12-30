@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      live_eval:
+        description: "Run a live 10-question eval against Gemini (uses free-tier quota)"
+        type: boolean
+        default: false
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: uv venv && uv pip install ./lightrag-cli ".[api]" pytest pytest-asyncio ruff
+      - name: Lint (GraphLens code)
+        run: uv run --no-sync ruff check lightrag/api/graphlens.py graphlens tests
+      - name: Tests
+        run: uv run --no-sync pytest tests -q
+      - name: Eval gate (committed results)
+        run: |
+          if [ -f graphlens/eval/results/summary.json ]; then
+            uv run --no-sync python graphlens/eval/eval.py gate
+          else
+            echo "::warning::No committed eval results yet; gate skipped"
+          fi
+
+  webui:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lightrag_webui
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run lint
+      - run: bunx tsc --noEmit
+      - run: bun test
+      - run: bun run build:vercel
+
+  live-eval:
+    if: github.event_name == 'workflow_dispatch' && inputs.live_eval
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GRAPHLENS_EVAL_OUT: ${{ github.workspace }}/live-eval
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - run: uv venv && uv pip install ./lightrag-cli ".[api]" google-genai
+      - name: Start the server on the shipped index
+        run: |
+          cp graphlens.env.example .env
+          GRAPHLENS_DAILY_CAP=0 nohup uv run --no-sync lightrag-server > server.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf localhost:8104/health && break; sleep 2; done
+      - name: Answer, judge, report, gate
+        run: |
+          uv run --no-sync python graphlens/eval/eval.py answer --limit 10
+          uv run --no-sync python graphlens/eval/eval.py judge
+          uv run --no-sync python graphlens/eval/eval.py report
+          uv run --no-sync python graphlens/eval/eval.py gate
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-eval
+          path: |
+            live-eval
+            server.log
