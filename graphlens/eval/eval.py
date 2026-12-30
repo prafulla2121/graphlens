@@ -20,7 +20,8 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 QUESTIONS = HERE / "questions.json"
-RESULTS = HERE / "results"
+# GRAPHLENS_EVAL_OUT lets CI write a fresh run without touching the committed one.
+RESULTS = Path(os.getenv("GRAPHLENS_EVAL_OUT") or HERE / "results")
 ANSWERS = RESULTS / "answers.json"
 VERDICTS = RESULTS / "verdicts.json"
 HAND = HERE / "hand_check.json"
