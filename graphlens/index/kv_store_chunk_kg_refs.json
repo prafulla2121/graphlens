@@ -1,0 +1,1857 @@
+{
+  "doc-199f908568e46fb135bd8329abe78872-chunk-000": {
+    "entity_names": [
+      "Chandrayaan-2",
+      "Chandrayaan-3",
+      "Fobos-Grunt",
+      "ISRO",
+      "K. Sivan",
+      "LVM3-M1",
+      "Lunar Orbiter",
+      "Manmohan Singh",
+      "Mars Orbiter Mission",
+      "Moon",
+      "Pragyan Rover",
+      "Roscosmos",
+      "S. Somanath",
+      "Satish Dhawan Space Centre",
+      "Vikram Lunar Lander"
+    ],
+    "relation_pairs": [
+      [
+        "Chandrayaan-2",
+        "Chandrayaan-3"
+      ],
+      [
+        "Chandrayaan-2",
+        "Fobos-Grunt"
+      ],
+      [
+        "Chandrayaan-2",
+        "ISRO"
+      ],
+      [
+        "Chandrayaan-2",
+        "LVM3-M1"
+      ],
+      [
+        "Chandrayaan-2",
+        "Lunar Orbiter"
+      ],
+      [
+        "Chandrayaan-2",
+        "Mars Orbiter Mission"
+      ],
+      [
+        "Chandrayaan-2",
+        "Pragyan Rover"
+      ],
+      [
+        "Chandrayaan-2",
+        "Roscosmos"
+      ],
+      [
+        "Chandrayaan-2",
+        "Satish Dhawan Space Centre"
+      ],
+      [
+        "Chandrayaan-2",
+        "Vikram Lunar Lander"
+      ]
+    ],
+    "create_time": 1798572821,
+    "update_time": 1798572821,
+    "_id": "doc-199f908568e46fb135bd8329abe78872-chunk-000"
+  },
+  "doc-199f908568e46fb135bd8329abe78872-chunk-001": {
+    "entity_names": [
+      "Chandrayaan-2",
+      "GSLV Mk III M1",
+      "Hindustan Aeronautics Limited",
+      "ISRO",
+      "OHRC",
+      "Orbiter",
+      "Pragyan",
+      "Satish Dhawan Space Centre",
+      "Space Applications Centre",
+      "Vikram",
+      "Vikram Sarabhai"
+    ],
+    "relation_pairs": [
+      [
+        "Chandrayaan-2",
+        "GSLV Mk III M1"
+      ],
+      [
+        "Chandrayaan-2",
+        "Orbiter"
+      ],
+      [
+        "Chandrayaan-2",
+        "Pragyan"
+      ],
+      [
+        "Chandrayaan-2",
+        "Satish Dhawan Space Centre"
+      ],
+      [
+        "Chandrayaan-2",
+        "Vikram"
+      ],
+      [
+        "Hindustan Aeronautics Limited",
+        "Orbiter"
+      ],
+      [
+        "OHRC",
+        "Orbiter"
+      ],
+      [
+        "Pragyan",
+        "Vikram"
+      ],
+      [
+        "Space Applications Centre",
+        "Vikram"
+      ],
+      [
+        "Vikram",
+        "Vikram Sarabhai"
+      ]
+    ],
+    "create_time": 1798572821,
+    "update_time": 1798572821,
+    "_id": "doc-199f908568e46fb135bd8329abe78872-chunk-001"
+  },
+  "doc-199f908568e46fb135bd8329abe78872-chunk-002": {
+    "entity_names": [
+      "Chandrayaan-2",
+      "IDSN",
+      "IIT Kanpur",
+      "INPE",
+      "ISRO",
+      "ISTRAC",
+      "Mission Control",
+      "NASA",
+      "Pragyan Rover",
+      "Stereoscopic Camera-based 3D Vision",
+      "Wisdom"
+    ],
+    "relation_pairs": [
+      [
+        "Chandrayaan-2",
+        "IDSN"
+      ],
+      [
+        "Chandrayaan-2",
+        "INPE"
+      ],
+      [
+        "Chandrayaan-2",
+        "ISRO"
+      ],
+      [
+        "Chandrayaan-2",
+        "ISTRAC"
+      ],
+      [
+        "Chandrayaan-2",
+        "NASA"
+      ],
+      [
+        "IIT Kanpur",
+        "Wisdom"
+      ],
+      [
+        "Mission Control",
+        "Wisdom"
+      ]
+    ],
+    "create_time": 1798572821,
+    "update_time": 1798572821,
+    "_id": "doc-199f908568e46fb135bd8329abe78872-chunk-002"
+  },
+  "doc-67fa348090cd71dad7e8688b84eeadc9-chunk-000": {
+    "entity_names": [
+      "Aditya-L1",
+      "Bhabha Atomic Research Centre",
+      "Chandrayaan-2",
+      "Chandrayaan-3",
+      "ESA",
+      "Gaganyaan",
+      "ISRO",
+      "LVM3",
+      "Laser Retroreflector Array",
+      "Lunar South Pole",
+      "Moon",
+      "NASA",
+      "Pragyan",
+      "Satish Dhawan Space Centre",
+      "Vikram"
+    ],
+    "relation_pairs": [
+      [
+        "Aditya-L1",
+        "ISRO"
+      ],
+      [
+        "Bhabha Atomic Research Centre",
+        "Chandrayaan-3"
+      ],
+      [
+        "Chandrayaan-2",
+        "ISRO"
+      ],
+      [
+        "Chandrayaan-3",
+        "ISRO"
+      ],
+      [
+        "Chandrayaan-3",
+        "Moon"
+      ],
+      [
+        "Chandrayaan-3",
+        "Pragyan"
+      ],
+      [
+        "Chandrayaan-3",
+        "Satish Dhawan Space Centre"
+      ],
+      [
+        "Chandrayaan-3",
+        "Vikram"
+      ],
+      [
+        "ESA",
+        "ISRO"
+      ],
+      [
+        "Gaganyaan",
+        "ISRO"
+      ],
+      [
+        "NASA",
+        "Vikram"
+      ]
+    ],
+    "create_time": 1798572857,
+    "update_time": 1798572857,
+    "_id": "doc-67fa348090cd71dad7e8688b84eeadc9-chunk-000"
+  },
+  "doc-67fa348090cd71dad7e8688b84eeadc9-chunk-001": {
+    "entity_names": [
+      "APXS",
+      "Andhra Pradesh",
+      "Bengaluru",
+      "ChaSTE",
+      "Chandrayaan-2",
+      "Chandrayaan-3",
+      "Earth",
+      "ILSA",
+      "ISRO",
+      "ISTRAC",
+      "Indian Department of Atomic Energy (DAE)",
+      "LIBS",
+      "LRA",
+      "LVM3 M4 rocket",
+      "Moon",
+      "NASA's Goddard Space Flight Center",
+      "Pragyan Rover",
+      "Propulsion Module",
+      "RAMBHA-LP",
+      "SHAPE",
+      "Satish Dhawan Space Centre Second Launch Pad",
+      "Sriharikota",
+      "Vikram Lander"
+    ],
+    "relation_pairs": [],
+    "create_time": 1798572857,
+    "update_time": 1798572857,
+    "_id": "doc-67fa348090cd71dad7e8688b84eeadc9-chunk-001"
+  },
+  "doc-67fa348090cd71dad7e8688b84eeadc9-chunk-002": {
+    "entity_names": [
+      "Chandrayaan-3",
+      "Earth",
+      "ISRO",
+      "ISRO Flight Dynamics Team",
+      "Lander",
+      "Moon",
+      "NASA",
+      "Propulsion Module",
+      "Rover",
+      "SHAPE",
+      "Solar Eclipse",
+      "Surveyor 6",
+      "Vikram"
+    ],
+    "relation_pairs": [
+      [
+        "Chandrayaan-3",
+        "ISRO"
+      ],
+      [
+        "Chandrayaan-3",
+        "Lander"
+      ],
+      [
+        "Chandrayaan-3",
+        "Propulsion Module"
+      ],
+      [
+        "Chandrayaan-3",
+        "Rover"
+      ],
+      [
+        "Earth",
+        "Propulsion Module"
+      ],
+      [
+        "ISRO Flight Dynamics Team",
+        "Propulsion Module"
+      ],
+      [
+        "Lander",
+        "Moon"
+      ],
+      [
+        "Lander",
+        "Vikram"
+      ],
+      [
+        "Moon",
+        "Rover"
+      ],
+      [
+        "Moon",
+        "Surveyor 6"
+      ],
+      [
+        "Moon",
+        "Vikram"
+      ],
+      [
+        "NASA",
+        "Surveyor 6"
+      ],
+      [
+        "Propulsion Module",
+        "SHAPE"
+      ]
+    ],
+    "create_time": 1798572857,
+    "update_time": 1798572857,
+    "_id": "doc-67fa348090cd71dad7e8688b84eeadc9-chunk-002"
+  },
+  "doc-10745aa833ce35dc895c4f8a53d398c8-chunk-000": {
+    "entity_names": [
+      "Astronautical Society Of India",
+      "Atal Bihari Vajpayee",
+      "Chandrayaan-1",
+      "ISRO",
+      "India",
+      "Indian Academy Of Sciences",
+      "Jawahar Point",
+      "Moon",
+      "Moon Impact Probe",
+      "NASA",
+      "National Lunar Mission Task Force",
+      "PSLV-XL (C-11)",
+      "Satish Dhawan Space Centre",
+      "Shackleton",
+      "South Pole Aitken Region"
+    ],
+    "relation_pairs": [
+      [
+        "Atal Bihari Vajpayee",
+        "Chandrayaan-1"
+      ],
+      [
+        "Chandrayaan-1",
+        "ISRO"
+      ],
+      [
+        "Chandrayaan-1",
+        "Indian Academy Of Sciences"
+      ],
+      [
+        "Chandrayaan-1",
+        "Moon"
+      ],
+      [
+        "Chandrayaan-1",
+        "Moon Impact Probe"
+      ],
+      [
+        "Chandrayaan-1",
+        "NASA"
+      ],
+      [
+        "Chandrayaan-1",
+        "PSLV-XL (C-11)"
+      ],
+      [
+        "ISRO",
+        "National Lunar Mission Task Force"
+      ],
+      [
+        "ISRO",
+        "Satish Dhawan Space Centre"
+      ],
+      [
+        "Jawahar Point",
+        "Moon Impact Probe"
+      ],
+      [
+        "Moon Impact Probe",
+        "Shackleton"
+      ]
+    ],
+    "create_time": 1798573803,
+    "update_time": 1798573803,
+    "_id": "doc-10745aa833ce35dc895c4f8a53d398c8-chunk-000"
+  },
+  "doc-10745aa833ce35dc895c4f8a53d398c8-chunk-001": {
+    "entity_names": [
+      "C1XS",
+      "Chandrayaan 1",
+      "ESA",
+      "HEX",
+      "HySI",
+      "ISRO",
+      "LLRI",
+      "M3",
+      "MIP",
+      "Mini-SAR",
+      "Moon",
+      "NASA",
+      "SARA",
+      "SIR-2",
+      "TMC"
+    ],
+    "relation_pairs": [
+      [
+        "C1XS",
+        "Chandrayaan 1"
+      ],
+      [
+        "C1XS",
+        "ESA"
+      ],
+      [
+        "Chandrayaan 1",
+        "HEX"
+      ],
+      [
+        "Chandrayaan 1",
+        "HySI"
+      ],
+      [
+        "Chandrayaan 1",
+        "LLRI"
+      ],
+      [
+        "Chandrayaan 1",
+        "M3"
+      ],
+      [
+        "Chandrayaan 1",
+        "MIP"
+      ],
+      [
+        "Chandrayaan 1",
+        "Mini-SAR"
+      ],
+      [
+        "Chandrayaan 1",
+        "SARA"
+      ],
+      [
+        "Chandrayaan 1",
+        "SIR-2"
+      ],
+      [
+        "Chandrayaan 1",
+        "TMC"
+      ],
+      [
+        "ESA",
+        "SARA"
+      ],
+      [
+        "ISRO",
+        "LLRI"
+      ],
+      [
+        "ISRO",
+        "MIP"
+      ],
+      [
+        "ISRO",
+        "TMC"
+      ],
+      [
+        "M3",
+        "NASA"
+      ],
+      [
+        "Mini-SAR",
+        "NASA"
+      ]
+    ],
+    "create_time": 1798573803,
+    "update_time": 1798573803,
+    "_id": "doc-10745aa833ce35dc895c4f8a53d398c8-chunk-001"
+  },
+  "doc-10745aa833ce35dc895c4f8a53d398c8-chunk-002": {
+    "entity_names": [
+      "Bulgarian Academy of Sciences",
+      "Chandrayaan-1",
+      "ISRO",
+      "ISTRAC",
+      "Johns Hopkins University Applied Physics Laboratory",
+      "Manmohan Singh",
+      "Mini-SAR",
+      "Naval Air Warfare Center",
+      "Northrop Grumman",
+      "PSLV C11",
+      "Peenya",
+      "RADOM-7",
+      "Raytheon",
+      "Sandia National Laboratories",
+      "Satish Dhawan Space Centre"
+    ],
+    "relation_pairs": [
+      [
+        "Bulgarian Academy of Sciences",
+        "RADOM-7"
+      ],
+      [
+        "Chandrayaan-1",
+        "ISRO"
+      ],
+      [
+        "Chandrayaan-1",
+        "ISTRAC"
+      ],
+      [
+        "Chandrayaan-1",
+        "Manmohan Singh"
+      ],
+      [
+        "Chandrayaan-1",
+        "PSLV C11"
+      ],
+      [
+        "Chandrayaan-1",
+        "Satish Dhawan Space Centre"
+      ],
+      [
+        "ISRO",
+        "Mini-SAR"
+      ],
+      [
+        "ISTRAC",
+        "Peenya"
+      ],
+      [
+        "Johns Hopkins University Applied Physics Laboratory",
+        "Mini-SAR"
+      ],
+      [
+        "Mini-SAR",
+        "Naval Air Warfare Center"
+      ],
+      [
+        "Mini-SAR",
+        "Northrop Grumman"
+      ],
+      [
+        "Mini-SAR",
+        "Raytheon"
+      ],
+      [
+        "Mini-SAR",
+        "Sandia National Laboratories"
+      ]
+    ],
+    "create_time": 1798573803,
+    "update_time": 1798573803,
+    "_id": "doc-10745aa833ce35dc895c4f8a53d398c8-chunk-002"
+  },
+  "doc-15c931211d2f04d0f02e7945332517c9-chunk-000": {
+    "entity_names": [
+      "ADCOS",
+      "Aditya-L1",
+      "Earth",
+      "ISRO",
+      "Jitendra Singh Rana",
+      "Lagrange Point 1",
+      "Nigar Shaji",
+      "PSLV-C57",
+      "Satish Dhawan Space Centre",
+      "Sun"
+    ],
+    "relation_pairs": [
+      [
+        "ADCOS",
+        "Aditya-L1"
+      ],
+      [
+        "Aditya-L1",
+        "ISRO"
+      ],
+      [
+        "Aditya-L1",
+        "Lagrange Point 1"
+      ],
+      [
+        "Aditya-L1",
+        "Nigar Shaji"
+      ],
+      [
+        "Aditya-L1",
+        "PSLV-C57"
+      ],
+      [
+        "Aditya-L1",
+        "Sun"
+      ],
+      [
+        "Jitendra Singh Rana",
+        "PSLV-C57"
+      ],
+      [
+        "PSLV-C57",
+        "Satish Dhawan Space Centre"
+      ]
+    ],
+    "create_time": 1798573971,
+    "update_time": 1798573971,
+    "_id": "doc-15c931211d2f04d0f02e7945332517c9-chunk-000"
+  },
+  "doc-15c931211d2f04d0f02e7945332517c9-chunk-001": {
+    "entity_names": [
+      "Aditya-L1",
+      "Earth",
+      "European Space Agency",
+      "ISRO",
+      "Indian Institute Of Astrophysics",
+      "Inter University Centre For Astronomy & Astrophysics",
+      "Lagrange 1 Point",
+      "SUIT",
+      "SoLEXS",
+      "Sun",
+      "VELC"
+    ],
+    "relation_pairs": [
+      [
+        "Aditya-L1",
+        "Earth"
+      ],
+      [
+        "Aditya-L1",
+        "European Space Agency"
+      ],
+      [
+        "Aditya-L1",
+        "ISRO"
+      ],
+      [
+        "Aditya-L1",
+        "Lagrange 1 Point"
+      ],
+      [
+        "Aditya-L1",
+        "SUIT"
+      ],
+      [
+        "Aditya-L1",
+        "SoLEXS"
+      ],
+      [
+        "Aditya-L1",
+        "Sun"
+      ],
+      [
+        "Aditya-L1",
+        "VELC"
+      ],
+      [
+        "Indian Institute Of Astrophysics",
+        "VELC"
+      ],
+      [
+        "Inter University Centre For Astronomy & Astrophysics",
+        "SUIT"
+      ]
+    ],
+    "create_time": 1798573971,
+    "update_time": 1798573971,
+    "_id": "doc-15c931211d2f04d0f02e7945332517c9-chunk-001"
+  },
+  "doc-15c931211d2f04d0f02e7945332517c9-chunk-002": {
+    "entity_names": [
+      "ASPEX",
+      "Aditya-L1",
+      "Cadmium Telluride",
+      "Cadmium Zinc Telluride",
+      "Coronal Mass Ejections",
+      "Digital Magnetometers",
+      "HEL1OS",
+      "Interplanetary Magnetic Fields",
+      "PAPA",
+      "Physical Research Laboratory",
+      "STEPS",
+      "STEPS 1",
+      "STEPS 2",
+      "SWEEP",
+      "SWICAR",
+      "SWIS",
+      "SoLEXS",
+      "Space Astronomy Group",
+      "Space Physics Laboratory",
+      "Sun",
+      "Sun-Earth Lagrangian point L1",
+      "U. R. Rao Satellite Centre",
+      "URSC",
+      "VELC",
+      "Vikram Sarabhai Space Centre"
+    ],
+    "relation_pairs": [
+      [
+        "ASPEX",
+        "Physical Research Laboratory"
+      ],
+      [
+        "ASPEX",
+        "STEPS"
+      ],
+      [
+        "ASPEX",
+        "SWIS"
+      ],
+      [
+        "Aditya-L1",
+        "Digital Magnetometers"
+      ],
+      [
+        "Aditya-L1",
+        "PAPA"
+      ],
+      [
+        "Cadmium Telluride",
+        "HEL1OS"
+      ],
+      [
+        "Cadmium Zinc Telluride",
+        "HEL1OS"
+      ],
+      [
+        "Coronal Mass Ejections",
+        "Digital Magnetometers"
+      ],
+      [
+        "Digital Magnetometers",
+        "Interplanetary Magnetic Fields"
+      ],
+      [
+        "HEL1OS",
+        "Space Astronomy Group"
+      ],
+      [
+        "HEL1OS",
+        "URSC"
+      ],
+      [
+        "PAPA",
+        "SWEEP"
+      ],
+      [
+        "PAPA",
+        "SWICAR"
+      ],
+      [
+        "PAPA",
+        "Space Physics Laboratory"
+      ],
+      [
+        "STEPS",
+        "STEPS 1"
+      ],
+      [
+        "STEPS",
+        "STEPS 2"
+      ],
+      [
+        "SoLEXS",
+        "Sun"
+      ],
+      [
+        "SoLEXS",
+        "Sun-Earth Lagrangian point L1"
+      ],
+      [
+        "SoLEXS",
+        "U. R. Rao Satellite Centre"
+      ],
+      [
+        "SoLEXS",
+        "VELC"
+      ],
+      [
+        "Space Physics Laboratory",
+        "Vikram Sarabhai Space Centre"
+      ]
+    ],
+    "create_time": 1798573971,
+    "update_time": 1798573971,
+    "_id": "doc-15c931211d2f04d0f02e7945332517c9-chunk-002"
+  },
+  "doc-4ac9ba26104b58ee024c3c5e5bc595c9-chunk-000": {
+    "entity_names": [
+      "BS Kiran",
+      "Bengaluru",
+      "Chandrayaan-2",
+      "European Space Agency",
+      "G. Madhavan Nair",
+      "ISRO Telemetry, Tracking and Command Network",
+      "Indian Deep Space Network",
+      "Indian Space Research Organisation",
+      "K. Radhakrishnan",
+      "MAVEN",
+      "Manmohan Singh",
+      "Mars",
+      "Mars Express",
+      "Mars Orbiter Mission",
+      "Mylswamy Annadurai",
+      "NASA",
+      "Polar Satellite Launch Vehicle",
+      "Satish Dhawan Space Centre",
+      "Subbiah Arunan",
+      "V Kesava Raju"
+    ],
+    "relation_pairs": [
+      [
+        "BS Kiran",
+        "Mars Orbiter Mission"
+      ],
+      [
+        "Bengaluru",
+        "ISRO Telemetry, Tracking and Command Network"
+      ],
+      [
+        "Bengaluru",
+        "Indian Deep Space Network"
+      ],
+      [
+        "Chandrayaan-2",
+        "Mars Orbiter Mission"
+      ],
+      [
+        "European Space Agency",
+        "Mars Express"
+      ],
+      [
+        "G. Madhavan Nair",
+        "Indian Space Research Organisation"
+      ],
+      [
+        "Indian Space Research Organisation",
+        "K. Radhakrishnan"
+      ],
+      [
+        "Indian Space Research Organisation",
+        "Mars Orbiter Mission"
+      ],
+      [
+        "Manmohan Singh",
+        "Mars Orbiter Mission"
+      ],
+      [
+        "Mars",
+        "Mars Orbiter Mission"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "Mylswamy Annadurai"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "NASA"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "Polar Satellite Launch Vehicle"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "Satish Dhawan Space Centre"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "Subbiah Arunan"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "V Kesava Raju"
+      ]
+    ],
+    "create_time": 1798574032,
+    "update_time": 1798574032,
+    "_id": "doc-4ac9ba26104b58ee024c3c5e5bc595c9-chunk-000"
+  },
+  "doc-4ac9ba26104b58ee024c3c5e5bc595c9-chunk-001": {
+    "entity_names": [
+      "A. S. Kiran Kumar",
+      "B Jayakumar",
+      "BS Kiran",
+      "Chandradathan",
+      "ISRO",
+      "ISRO Satellite Centre",
+      "Jonathan Amos",
+      "K. Radhakrishnan",
+      "K. Suresh",
+      "M. Y. S. Prasad",
+      "MS Pannirselvam",
+      "Mars",
+      "Mars Orbiter Mission",
+      "Moumita Dutta",
+      "Mylswamy Annadurai",
+      "Nandini Harinath",
+      "Narendra Modi",
+      "P. Kunhikrishnan",
+      "PSLV",
+      "R. Satish",
+      "Ritu Karidhal",
+      "S Ramakrishnan",
+      "S. K. Shivakumar",
+      "Satish Dhawan Space Centre",
+      "Sriharikota Rocket port",
+      "Subbiah Arunan",
+      "V Kesava Raju",
+      "V Koteswara Rao"
+    ],
+    "relation_pairs": [
+      [
+        "A. S. Kiran Kumar",
+        "ISRO"
+      ],
+      [
+        "B Jayakumar",
+        "PSLV"
+      ],
+      [
+        "ISRO",
+        "K. Radhakrishnan"
+      ],
+      [
+        "ISRO Satellite Centre",
+        "Mars Orbiter Mission"
+      ],
+      [
+        "ISRO Satellite Centre",
+        "S. K. Shivakumar"
+      ],
+      [
+        "M. Y. S. Prasad",
+        "Satish Dhawan Space Centre"
+      ],
+      [
+        "MS Pannirselvam",
+        "Sriharikota Rocket port"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "Mylswamy Annadurai"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "Nandini Harinath"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "P. Kunhikrishnan"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "Ritu Karidhal"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "Subbiah Arunan"
+      ],
+      [
+        "Mars Orbiter Mission",
+        "V Kesava Raju"
+      ],
+      [
+        "P. Kunhikrishnan",
+        "PSLV"
+      ],
+      [
+        "PSLV",
+        "S Ramakrishnan"
+      ]
+    ],
+    "create_time": 1798574032,
+    "update_time": 1798574032,
+    "_id": "doc-4ac9ba26104b58ee024c3c5e5bc595c9-chunk-001"
+  },
+  "doc-4ac9ba26104b58ee024c3c5e5bc595c9-chunk-002": {
+    "entity_names": [
+      "Geosynchronous Satellite Launch Vehicle",
+      "Hartebeesthoek Ground Station",
+      "ISRO",
+      "ISRO Telemetry, Tracking and Command Network",
+      "Indian Deep Space Network",
+      "Liquid Fuel Engine",
+      "Lithium-ion Battery",
+      "MAR31750 Processor",
+      "MOM",
+      "NASA Deep Space Network",
+      "Polar Satellite Launch Vehicle",
+      "South African National Space Agency",
+      "Thrusters"
+    ],
+    "relation_pairs": [
+      [
+        "Geosynchronous Satellite Launch Vehicle",
+        "ISRO"
+      ],
+      [
+        "ISRO",
+        "MOM"
+      ],
+      [
+        "ISRO Telemetry, Tracking and Command Network",
+        "MOM"
+      ],
+      [
+        "Indian Deep Space Network",
+        "MOM"
+      ],
+      [
+        "Liquid Fuel Engine",
+        "MOM"
+      ],
+      [
+        "Lithium-ion Battery",
+        "MOM"
+      ],
+      [
+        "MOM",
+        "NASA Deep Space Network"
+      ],
+      [
+        "MOM",
+        "Polar Satellite Launch Vehicle"
+      ],
+      [
+        "MOM",
+        "South African National Space Agency"
+      ],
+      [
+        "MOM",
+        "Thrusters"
+      ]
+    ],
+    "create_time": 1798574032,
+    "update_time": 1798574032,
+    "_id": "doc-4ac9ba26104b58ee024c3c5e5bc595c9-chunk-002"
+  },
+  "doc-14ca10ac42290ec60d40a128bf6c1b93-chunk-000": {
+    "entity_names": [
+      "AstroSat",
+      "Cadmium Zinc Telluride Imager (CZTI)",
+      "Imaging X-ray Polarimetry Explorer (IXPE)",
+      "Indian Space Research Organisation",
+      "Large Area X-ray Proportional Counter (LAXPC)",
+      "NASA",
+      "PSLV",
+      "PSLV Orbital Experimental Module POEM-3",
+      "PSLV-C58",
+      "Polarimeter Instrument in X-rays (POLIX)",
+      "Raman Research Institute",
+      "Space Astronomy Group",
+      "U R Rao Satellite Centre",
+      "X-ray Spectroscopy and Timing (XSPECT)",
+      "XPoSat"
+    ],
+    "relation_pairs": [
+      [
+        "AstroSat",
+        "Cadmium Zinc Telluride Imager (CZTI)"
+      ],
+      [
+        "AstroSat",
+        "Large Area X-ray Proportional Counter (LAXPC)"
+      ],
+      [
+        "Imaging X-ray Polarimetry Explorer (IXPE)",
+        "NASA"
+      ],
+      [
+        "Imaging X-ray Polarimetry Explorer (IXPE)",
+        "XPoSat"
+      ],
+      [
+        "Indian Space Research Organisation",
+        "XPoSat"
+      ],
+      [
+        "PSLV",
+        "XPoSat"
+      ],
+      [
+        "PSLV Orbital Experimental Module POEM-3",
+        "PSLV-C58"
+      ],
+      [
+        "PSLV-C58",
+        "XPoSat"
+      ],
+      [
+        "Polarimeter Instrument in X-rays (POLIX)",
+        "Raman Research Institute"
+      ],
+      [
+        "Polarimeter Instrument in X-rays (POLIX)",
+        "XPoSat"
+      ],
+      [
+        "Raman Research Institute",
+        "XPoSat"
+      ],
+      [
+        "Space Astronomy Group",
+        "U R Rao Satellite Centre"
+      ],
+      [
+        "Space Astronomy Group",
+        "X-ray Spectroscopy and Timing (XSPECT)"
+      ],
+      [
+        "U R Rao Satellite Centre",
+        "XPoSat"
+      ],
+      [
+        "X-ray Spectroscopy and Timing (XSPECT)",
+        "XPoSat"
+      ]
+    ],
+    "create_time": 1798574104,
+    "update_time": 1798574104,
+    "_id": "doc-14ca10ac42290ec60d40a128bf6c1b93-chunk-000"
+  },
+  "doc-14ca10ac42290ec60d40a128bf6c1b93-chunk-001": {
+    "entity_names": [
+      "4U 1608-52",
+      "Aditya-L1",
+      "Cassiopeia A",
+      "Chandrayaan-2 Orbiter",
+      "Crab Pulsar",
+      "ISRO",
+      "MAXI",
+      "POLIX",
+      "Swept Charge Devices",
+      "XPoSat",
+      "XSPECT"
+    ],
+    "relation_pairs": [
+      [
+        "4U 1608-52",
+        "MAXI"
+      ],
+      [
+        "4U 1608-52",
+        "XSPECT"
+      ],
+      [
+        "Aditya-L1",
+        "XPoSat"
+      ],
+      [
+        "Cassiopeia A",
+        "XSPECT"
+      ],
+      [
+        "Chandrayaan-2 Orbiter",
+        "XPoSat"
+      ],
+      [
+        "Crab Pulsar",
+        "POLIX"
+      ],
+      [
+        "ISRO",
+        "XPoSat"
+      ],
+      [
+        "POLIX",
+        "XPoSat"
+      ],
+      [
+        "XPoSat",
+        "XSPECT"
+      ]
+    ],
+    "create_time": 1798574104,
+    "update_time": 1798574104,
+    "_id": "doc-14ca10ac42290ec60d40a128bf6c1b93-chunk-001"
+  },
+  "doc-a1c63de7ce50bb41fbf71bbb510d97c8-chunk-000": {
+    "entity_names": [
+      "A. Rajarajan",
+      "DRDO",
+      "G. Madhavan Nair",
+      "Gaganyaan",
+      "Hindustan Aeronautics Limited",
+      "ISRO",
+      "Imtiaz Ali Khan",
+      "Indian Human Spaceflight Programme",
+      "LVM3",
+      "Rakesh Sharma",
+      "Salyut 7 Orbital Station",
+      "Soviet Union",
+      "Soyuz T-11",
+      "Space Capsule Recovery Experiment",
+      "V. Narayanan",
+      "V. R. Lalithambika"
+    ],
+    "relation_pairs": [
+      [
+        "DRDO",
+        "Gaganyaan"
+      ],
+      [
+        "G. Madhavan Nair",
+        "ISRO"
+      ],
+      [
+        "Gaganyaan",
+        "Hindustan Aeronautics Limited"
+      ],
+      [
+        "Gaganyaan",
+        "ISRO"
+      ],
+      [
+        "Gaganyaan",
+        "Indian Human Spaceflight Programme"
+      ],
+      [
+        "ISRO",
+        "LVM3"
+      ],
+      [
+        "ISRO",
+        "Space Capsule Recovery Experiment"
+      ],
+      [
+        "Imtiaz Ali Khan",
+        "Indian Human Spaceflight Programme"
+      ],
+      [
+        "Indian Human Spaceflight Programme",
+        "V. R. Lalithambika"
+      ],
+      [
+        "Rakesh Sharma",
+        "Salyut 7 Orbital Station"
+      ],
+      [
+        "Rakesh Sharma",
+        "Soyuz T-11"
+      ]
+    ],
+    "create_time": 1798574177,
+    "update_time": 1798574177,
+    "_id": "doc-a1c63de7ce50bb41fbf71bbb510d97c8-chunk-000"
+  },
+  "doc-a1c63de7ce50bb41fbf71bbb510d97c8-chunk-001": {
+    "entity_names": [
+      "BAS-01 Base Module",
+      "COVID-19 Pandemic",
+      "Capsule Recovery Experiment",
+      "Gaganyaan",
+      "HLVM3",
+      "ISRO",
+      "Indian Human Spaceflight Program",
+      "Jitendra Singh Rana",
+      "Liquid Propulsion Systems Centre",
+      "Narendra Modi",
+      "Union Cabinet"
+    ],
+    "relation_pairs": [
+      [
+        "BAS-01 Base Module",
+        "Indian Human Spaceflight Program"
+      ],
+      [
+        "BAS-01 Base Module",
+        "Union Cabinet"
+      ],
+      [
+        "COVID-19 Pandemic",
+        "Jitendra Singh Rana"
+      ],
+      [
+        "Gaganyaan",
+        "HLVM3"
+      ],
+      [
+        "Gaganyaan",
+        "ISRO"
+      ],
+      [
+        "Gaganyaan",
+        "Liquid Propulsion Systems Centre"
+      ],
+      [
+        "Indian Human Spaceflight Program",
+        "Narendra Modi"
+      ],
+      [
+        "Indian Human Spaceflight Program",
+        "Union Cabinet"
+      ]
+    ],
+    "create_time": 1798574177,
+    "update_time": 1798574177,
+    "_id": "doc-a1c63de7ce50bb41fbf71bbb510d97c8-chunk-001"
+  },
+  "doc-a1c63de7ce50bb41fbf71bbb510d97c8-chunk-002": {
+    "entity_names": [
+      "Australian Space Agency",
+      "BAS-1 Module",
+      "Bengaluru",
+      "Brigitte Godard",
+      "Cocos (Keeling) Islands",
+      "Crew Escape System",
+      "Defence Bioengineering and Electromedical Laboratory",
+      "Earth",
+      "Energia",
+      "European Space Agency",
+      "Gaganyaan",
+      "Gaganyaan Crew Module",
+      "Glavkosmos",
+      "Human Space Flight Centre",
+      "Hypersonic Experimental Aerodynamics Laboratory",
+      "IIT Kanpur",
+      "ISRO",
+      "Indian Human Spaceflight Programme",
+      "LVM3",
+      "Madhavan Chandradathan",
+      "NPP Zvezda",
+      "Narendra Modi",
+      "Russia",
+      "Russian Cosmonaut Center",
+      "S2",
+      "Satish Dhawan Space Centre"
+    ],
+    "relation_pairs": [
+      [
+        "Australian Space Agency",
+        "ISRO"
+      ],
+      [
+        "Brigitte Godard",
+        "European Space Agency"
+      ],
+      [
+        "Cocos (Keeling) Islands",
+        "ISRO"
+      ],
+      [
+        "Crew Escape System",
+        "Gaganyaan Crew Module"
+      ],
+      [
+        "Earth",
+        "Gaganyaan Crew Module"
+      ],
+      [
+        "Energia",
+        "Gaganyaan Crew Module"
+      ],
+      [
+        "European Space Agency",
+        "Gaganyaan"
+      ],
+      [
+        "Gaganyaan",
+        "Indian Human Spaceflight Programme"
+      ],
+      [
+        "Gaganyaan",
+        "S2"
+      ],
+      [
+        "Gaganyaan Crew Module",
+        "NPP Zvezda"
+      ],
+      [
+        "Glavkosmos",
+        "Human Space Flight Centre"
+      ],
+      [
+        "Human Space Flight Centre",
+        "Indian Human Spaceflight Programme"
+      ],
+      [
+        "Hypersonic Experimental Aerodynamics Laboratory",
+        "S2"
+      ],
+      [
+        "IIT Kanpur",
+        "S2"
+      ],
+      [
+        "ISRO",
+        "LVM3"
+      ],
+      [
+        "Indian Human Spaceflight Programme",
+        "Narendra Modi"
+      ],
+      [
+        "Madhavan Chandradathan",
+        "Satish Dhawan Space Centre"
+      ]
+    ],
+    "create_time": 1798574177,
+    "update_time": 1798574177,
+    "_id": "doc-a1c63de7ce50bb41fbf71bbb510d97c8-chunk-002"
+  },
+  "doc-854292f0113856833457249a0b562f20-chunk-000": {
+    "entity_names": [
+      "1.2m Trisonic Wind Tunnel Facility",
+      "Aditya-L1",
+      "Andhra Pradesh",
+      "Astrosat",
+      "Chandrayaan-1",
+      "Falcon 9 Rocket",
+      "Geostationary Transfer Orbit (GTO)",
+      "Hindustan Aeronautics Limited",
+      "ISRO",
+      "ISRO Inertial Systems Unit (IISU)",
+      "Indian Remote Sensing (IRS) Satellites",
+      "Kerala",
+      "Larsen & Toubro",
+      "Liquid Propulsion Systems Centre (LPSC)",
+      "Mars Orbiter Mission (Mangalyaan)",
+      "National Aerospace Laboratories",
+      "NewSpace India Limited",
+      "PSLV Planning Group",
+      "Polar Satellite Launch Vehicle (PSLV)",
+      "Russia",
+      "S Srinivasan",
+      "Satish Dhawan Space Centre (SHAR)",
+      "SpaceX",
+      "Sriharikota",
+      "Sun-synchronous Orbits",
+      "Thiruvananthapuram",
+      "Transporter-1 Mission",
+      "Valiamala"
+    ],
+    "relation_pairs": [
+      [
+        "1.2m Trisonic Wind Tunnel Facility",
+        "National Aerospace Laboratories"
+      ],
+      [
+        "Aditya-L1",
+        "Polar Satellite Launch Vehicle (PSLV)"
+      ],
+      [
+        "Andhra Pradesh",
+        "Satish Dhawan Space Centre (SHAR)"
+      ],
+      [
+        "Astrosat",
+        "Polar Satellite Launch Vehicle (PSLV)"
+      ],
+      [
+        "Chandrayaan-1",
+        "Polar Satellite Launch Vehicle (PSLV)"
+      ],
+      [
+        "Falcon 9 Rocket",
+        "Transporter-1 Mission"
+      ],
+      [
+        "Geostationary Transfer Orbit (GTO)",
+        "Polar Satellite Launch Vehicle (PSLV)"
+      ],
+      [
+        "Hindustan Aeronautics Limited",
+        "NewSpace India Limited"
+      ],
+      [
+        "ISRO",
+        "Polar Satellite Launch Vehicle (PSLV)"
+      ],
+      [
+        "ISRO Inertial Systems Unit (IISU)",
+        "Thiruvananthapuram"
+      ],
+      [
+        "Indian Remote Sensing (IRS) Satellites",
+        "Polar Satellite Launch Vehicle (PSLV)"
+      ],
+      [
+        "Kerala",
+        "Liquid Propulsion Systems Centre (LPSC)"
+      ],
+      [
+        "Larsen & Toubro",
+        "NewSpace India Limited"
+      ],
+      [
+        "Liquid Propulsion Systems Centre (LPSC)",
+        "Thiruvananthapuram"
+      ],
+      [
+        "Liquid Propulsion Systems Centre (LPSC)",
+        "Valiamala"
+      ],
+      [
+        "Mars Orbiter Mission (Mangalyaan)",
+        "Polar Satellite Launch Vehicle (PSLV)"
+      ],
+      [
+        "PSLV Planning Group",
+        "S Srinivasan"
+      ],
+      [
+        "Polar Satellite Launch Vehicle (PSLV)",
+        "Sun-synchronous Orbits"
+      ],
+      [
+        "Satish Dhawan Space Centre (SHAR)",
+        "Sriharikota"
+      ],
+      [
+        "SpaceX",
+        "Transporter-1 Mission"
+      ]
+    ],
+    "create_time": 1798574375,
+    "update_time": 1798574375,
+    "_id": "doc-854292f0113856833457249a0b562f20-chunk-000"
+  },
+  "doc-854292f0113856833457249a0b562f20-chunk-001": {
+    "entity_names": [
+      "Gaganyaan Programme",
+      "Hindustan Aeronautics Limited",
+      "ISRO",
+      "Larsen & Toubro",
+      "NewSpace India Limited",
+      "PSLV",
+      "PSLV-XL",
+      "SITVC System",
+      "SOLVE Booster",
+      "Vikas Engine"
+    ],
+    "relation_pairs": [
+      [
+        "Gaganyaan Programme",
+        "ISRO"
+      ],
+      [
+        "Hindustan Aeronautics Limited",
+        "NewSpace India Limited"
+      ],
+      [
+        "ISRO",
+        "PSLV"
+      ],
+      [
+        "ISRO",
+        "SITVC System"
+      ],
+      [
+        "ISRO",
+        "SOLVE Booster"
+      ],
+      [
+        "Larsen & Toubro",
+        "NewSpace India Limited"
+      ],
+      [
+        "PSLV",
+        "PSLV-XL"
+      ],
+      [
+        "PSLV",
+        "Vikas Engine"
+      ]
+    ],
+    "create_time": 1798574375,
+    "update_time": 1798574375,
+    "_id": "doc-854292f0113856833457249a0b562f20-chunk-001"
+  },
+  "doc-854292f0113856833457249a0b562f20-chunk-002": {
+    "entity_names": [
+      "AISAT",
+      "ARIS 101F",
+      "IIST",
+      "IPRC",
+      "ISRO",
+      "KalamSAT-V2",
+      "POEM",
+      "PS4",
+      "PS4-OP",
+      "PSLV",
+      "Payload Fairing",
+      "RLV-OREX",
+      "Satellize",
+      "Space Kidz India",
+      "Wipro 3D"
+    ],
+    "relation_pairs": [
+      [
+        "AISAT",
+        "Satellize"
+      ],
+      [
+        "ARIS 101F",
+        "IIST"
+      ],
+      [
+        "IPRC",
+        "ISRO"
+      ],
+      [
+        "ISRO",
+        "RLV-OREX"
+      ],
+      [
+        "KalamSAT-V2",
+        "Space Kidz India"
+      ],
+      [
+        "POEM",
+        "PS4-OP"
+      ],
+      [
+        "PS4",
+        "PS4-OP"
+      ],
+      [
+        "PS4",
+        "PSLV"
+      ],
+      [
+        "PS4",
+        "Wipro 3D"
+      ],
+      [
+        "PSLV",
+        "Payload Fairing"
+      ]
+    ],
+    "create_time": 1798574375,
+    "update_time": 1798574375,
+    "_id": "doc-854292f0113856833457249a0b562f20-chunk-002"
+  },
+  "doc-d3049f3ad53818b24979d8ab7a0d6c67-chunk-000": {
+    "entity_names": [
+      "AstroSat",
+      "AstroSat-2",
+      "ISRO",
+      "IXAE",
+      "LAXPC",
+      "PSLV-XL",
+      "Photek",
+      "SXT",
+      "Satish Dhawan Space Centre",
+      "UVIT"
+    ],
+    "relation_pairs": [
+      [
+        "AstroSat",
+        "ISRO"
+      ],
+      [
+        "AstroSat",
+        "LAXPC"
+      ],
+      [
+        "AstroSat",
+        "PSLV-XL"
+      ],
+      [
+        "AstroSat",
+        "SXT"
+      ],
+      [
+        "AstroSat",
+        "Satish Dhawan Space Centre"
+      ],
+      [
+        "AstroSat",
+        "UVIT"
+      ],
+      [
+        "AstroSat-2",
+        "ISRO"
+      ],
+      [
+        "Photek",
+        "UVIT"
+      ]
+    ],
+    "create_time": 1798574463,
+    "update_time": 1798574463,
+    "_id": "doc-d3049f3ad53818b24979d8ab7a0d6c67-chunk-000"
+  },
+  "doc-d3049f3ad53818b24979d8ab7a0d6c67-chunk-001": {
+    "entity_names": [
+      "Astrosat",
+      "CPM",
+      "CZTI",
+      "IDSN",
+      "ISRO",
+      "ISTRAC",
+      "IUCAA",
+      "LAXPC",
+      "PSLV-C34",
+      "SSM",
+      "TIFR"
+    ],
+    "relation_pairs": [
+      [
+        "Astrosat",
+        "CPM"
+      ],
+      [
+        "Astrosat",
+        "CZTI"
+      ],
+      [
+        "Astrosat",
+        "IDSN"
+      ],
+      [
+        "Astrosat",
+        "ISRO"
+      ],
+      [
+        "Astrosat",
+        "ISTRAC"
+      ],
+      [
+        "Astrosat",
+        "LAXPC"
+      ],
+      [
+        "Astrosat",
+        "PSLV-C34"
+      ],
+      [
+        "Astrosat",
+        "SSM"
+      ],
+      [
+        "Astrosat",
+        "TIFR"
+      ],
+      [
+        "ISRO",
+        "IUCAA"
+      ]
+    ],
+    "create_time": 1798574463,
+    "update_time": 1798574463,
+    "_id": "doc-d3049f3ad53818b24979d8ab7a0d6c67-chunk-001"
+  },
+  "doc-d3049f3ad53818b24979d8ab7a0d6c67-chunk-002": {
+    "entity_names": [
+      "AUDFs01",
+      "Abell 2256",
+      "Astrosat",
+      "Chandra X-ray Observatory",
+      "Crab Pulsar",
+      "GRS 1915+105",
+      "GW170104",
+      "Hubble Space Telescope",
+      "ISRO Satellite Centre",
+      "Indian Space Dreams",
+      "Inter-University Centre For Astronomy And Astrophysics",
+      "Kanak Saha",
+      "LIGO",
+      "Nature Astronomy",
+      "Physical Research Laboratory",
+      "Proxima Centauri",
+      "RX J0209.6-7427",
+      "Sue Sudbury",
+      "Tata Institute Of Fundamental Research",
+      "URSC",
+      "Vikram Sarabhai Space Centre"
+    ],
+    "relation_pairs": [
+      [
+        "AUDFs01",
+        "Astrosat"
+      ],
+      [
+        "AUDFs01",
+        "Kanak Saha"
+      ],
+      [
+        "Astrosat",
+        "GW170104"
+      ],
+      [
+        "Astrosat",
+        "Indian Space Dreams"
+      ],
+      [
+        "Astrosat",
+        "Proxima Centauri"
+      ],
+      [
+        "Astrosat",
+        "RX J0209.6-7427"
+      ],
+      [
+        "Chandra X-ray Observatory",
+        "Proxima Centauri"
+      ],
+      [
+        "Crab Pulsar",
+        "Inter-University Centre For Astronomy And Astrophysics"
+      ],
+      [
+        "Crab Pulsar",
+        "Nature Astronomy"
+      ],
+      [
+        "Crab Pulsar",
+        "Physical Research Laboratory"
+      ],
+      [
+        "Crab Pulsar",
+        "Tata Institute Of Fundamental Research"
+      ],
+      [
+        "Hubble Space Telescope",
+        "Proxima Centauri"
+      ],
+      [
+        "Indian Space Dreams",
+        "Sue Sudbury"
+      ],
+      [
+        "Inter-University Centre For Astronomy And Astrophysics",
+        "Kanak Saha"
+      ]
+    ],
+    "create_time": 1798574463,
+    "update_time": 1798574463,
+    "_id": "doc-d3049f3ad53818b24979d8ab7a0d6c67-chunk-002"
+  }
+}
