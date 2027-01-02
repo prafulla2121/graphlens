@@ -109,8 +109,7 @@ export const supportedFileTypes = {
 export const SiteInfo = {
   name: 'GraphLens',
   home: '/',
-  github: 'https://github.com/prafulla2121/graphlens',
-  upstream: 'https://github.com/HKUDS/LightRAG'
+  github: 'https://github.com/prafulla2121/graphlens'
 }
 
 // --- Graph layout performance thresholds ------------------------------------

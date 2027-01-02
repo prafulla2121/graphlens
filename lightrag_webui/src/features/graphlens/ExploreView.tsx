@@ -179,7 +179,7 @@ export default function ExploreView() {
           </ul>
         </div>
         <p className="text-muted-foreground hidden text-xs md:block">
-          <a href={SiteInfo.upstream} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+          <a href={SiteInfo.github} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
             Made by Prafulla Purohit
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
