@@ -3,7 +3,7 @@
 ## Status (2026-12-30)
 
 - Web UI: deployed to https://graphlens-prafulla.vercel.app (Explore works from the static graph).
-- API on Render: **not deployed**, `RENDER_API_KEY` was empty. Run step 1 below.
+- API on Render: deployed from `render.yaml` to https://graphlens-api-od6r.onrender.com.
 - Index: **7 of 20 articles** built; stopped on the Gemini embedding daily quota
   (1,000/day). Before deploying the API, finish it (README "Eval results" has the
   commands), commit `graphlens/index/` and the new `isro-graph.json`, then deploy.
@@ -38,8 +38,8 @@ are in `render.yaml` if you prefer Dashboard -> New -> Blueprint.
 First build takes ~5-8 min. Check it:
 
 ```bash
-curl https://graphlens-api.onrender.com/health
-curl -X POST https://graphlens-api.onrender.com/compare -H "Content-Type: application/json" \
+curl https://graphlens-api-od6r.onrender.com/health
+curl -X POST https://graphlens-api-od6r.onrender.com/compare -H "Content-Type: application/json" \
   -d '{"query":"Which rocket launched Chandrayaan-3?"}'
 ```
 
@@ -49,7 +49,7 @@ If Render gives the service a different URL, rebuild the web UI with that URL (s
 
 ```bash
 cd lightrag_webui
-VITE_BACKEND_URL=https://graphlens-api.onrender.com bun run build:vercel
+VITE_BACKEND_URL=https://graphlens-api-od6r.onrender.com bun run build:vercel
 vercel deploy --prod --yes          # project graphlens-prafulla (vercel.json)
 ```
 
@@ -69,7 +69,7 @@ Then Actions -> CI -> Run workflow -> tick "live_eval".
 
 - **Gemini free tier is tiny per model** (e.g. 20 requests/day for
   `gemini-2.5-flash-lite` on this key). GraphLens answers with
-  `gemma-4-26b-a4b-it` and walks down `GRAPHLENS_FALLBACK_MODELS` on quota or
+  `gemini-3.1-flash-lite` and walks down `GRAPHLENS_FALLBACK_MODELS` on quota or
   overload errors; set `GROQ_API_KEY` for one more fallback.
 - One Compare costs 3 LLM calls (naive answer, mix keywords, mix answer).
   Per-IP cap: `GRAPHLENS_DAILY_CAP` (20/day). Repeated questions are served

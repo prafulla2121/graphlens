@@ -8,7 +8,7 @@ over it. One click runs the same question through **normal vector RAG** and
 **graph RAG** side by side, with the retrieved context for each, so you can see
 *why* one answer is better.
 
-- Live demo: **https://graphlens-prafulla.vercel.app** (the Explore graph works now; the API on Render free tier is not deployed yet, so Compare and Ask show a friendly error until it is, see [DEPLOY.md](DEPLOY.md))
+- Live demo: **https://graphlens-prafulla.vercel.app** (the API sleeps when idle on a free server, so the first question can take about a minute; see [DEPLOY.md](DEPLOY.md))
 
 ![Explore: the 3D knowledge graph](docs/media/explore.png)
 
@@ -114,7 +114,7 @@ Tests: `uv pip install pytest pytest-asyncio && uv run pytest tests` and, in
   Re-measure under query load once the full index is built.
 - **Gemini free quotas are per model and small**: on this key, 20 requests/day for
   `gemini-2.5-flash-lite` and 1,000 embedding texts/day (100/min) for
-  `gemini-embedding-001`. That is why answers use `gemma-4-26b-a4b-it` with a
+  `gemini-embedding-001`. That is why answers use `gemini-3.1-flash-lite` with a
   fallback chain of other Gemini API models, and why the index is built offline
   over more than one day with `build_index.py --resume`.
 - **Per-IP cap**: 20 questions/day (`GRAPHLENS_DAILY_CAP`). One Compare is one
