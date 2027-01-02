@@ -3,7 +3,7 @@
   "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "lightrag-webui",
+      "name": "graphlens-webui",
       "dependencies": {
         "@faker-js/faker": "^10.6.0",
         "@radix-ui/react-alert-dialog": "^1.2.6",

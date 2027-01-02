@@ -34,7 +34,7 @@ describe('StatusIndicator', () => {
     await waitFor(() => {
       expect(screen.queryAllByRole('dialog')).toHaveLength(1)
     })
-    expect(screen.queryAllByText('LightRAG Server Settings')).toHaveLength(1)
+    expect(screen.queryAllByText('GraphLens Server Settings')).toHaveLength(1)
   })
 
 })

@@ -1,0 +1,7 @@
+GraphLens
+Copyright 2026 Prafulla Purohit
+
+This product includes software from third parties, used under the MIT License:
+  - HKUDS/LightRAG (lightrag/, lightrag-cli/, lightrag_webui/), Copyright (c) 2025 LightRAG Team
+    https://github.com/HKUDS/LightRAG (commit df498b7)
+See LICENSE for the full text.

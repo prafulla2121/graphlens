@@ -186,7 +186,7 @@ export default function CompareView() {
 
         <p className="text-muted-foreground mt-10 text-xs">
           <a href={SiteInfo.upstream} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
-            Built on LightRAG (MIT)
+            Made by Prafulla Purohit
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
         </p>

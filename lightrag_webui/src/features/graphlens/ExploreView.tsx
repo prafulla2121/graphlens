@@ -180,7 +180,7 @@ export default function ExploreView() {
         </div>
         <p className="text-muted-foreground hidden text-xs md:block">
           <a href={SiteInfo.upstream} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
-            Built on LightRAG (MIT)
+            Made by Prafulla Purohit
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
         </p>

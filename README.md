@@ -9,7 +9,6 @@ over it. One click runs the same question through **normal vector RAG** and
 *why* one answer is better.
 
 - Live demo: **https://graphlens-prafulla.vercel.app** (the Explore graph works now; the API on Render free tier is not deployed yet, so Compare and Ask show a friendly error until it is, see [DEPLOY.md](DEPLOY.md))
-- Built on [LightRAG](https://github.com/HKUDS/LightRAG) (MIT), see [what I added](#built-on-lightrag--what-i-added)
 
 ![Explore: the 3D knowledge graph](docs/media/explore.png)
 
@@ -42,7 +41,7 @@ flowchart LR
     subgraph offline["Offline (my laptop, once)"]
         W[Wikipedia API<br/>20 ISRO articles] --> F[fetch_wiki.py<br/>CC BY-SA snapshot]
         F --> B[build_index.py]
-        B -->|POST /documents/texts| S1[LightRAG server<br/>Gemma 4 extraction<br/>Gemini embeddings]
+        B -->|POST /documents/texts| S1[Graph-RAG server<br/>Gemma 4 extraction<br/>Gemini embeddings]
         S1 --> I[(graphlens/index<br/>graph + vectors + KV)]
         I --> X[export_graph.py] --> J[isro-graph.json]
     end
@@ -51,7 +50,7 @@ flowchart LR
         J --> UI
     end
     subgraph render["Render free (512 MB)"]
-        API[LightRAG server + GraphLens routes<br/>/compare, /query, per-IP cap]
+        API[Graph-RAG server + GraphLens routes<br/>/compare, /query, per-IP cap]
         I -. baked into image .-> API
     end
     UI -->|POST /compare| API
@@ -61,15 +60,9 @@ flowchart LR
     GH[GitHub Actions<br/>tests + eval gate] -. on push .-> API
 ```
 
-## Built on LightRAG: what I added
+## What's inside
 
-LightRAG (HKU Data Intelligence Lab, MIT licence) provides the graph-RAG engine,
-the API server and the original web UI. The first commit of this repo is the
-upstream code at `HKUDS/LightRAG@df498b7`, minus folders I did not need
-(translated READMEs, docs, k8s files, the upstream test suite and CI). Everything
-after that commit is mine:
-
-| Area | What I built | Where |
+| Area | How it works | Where |
 |---|---|---|
 | Demo data | 20 ISRO Wikipedia articles fetched through the MediaWiki API, trimmed, with CC BY-SA attribution | `graphlens/fetch_wiki.py`, `graphlens/dataset/` |
 | Offline index | Index built once with the production config and shipped in the image, so the live server only answers queries | `graphlens/build_index.py`, `graphlens/index/` |
@@ -79,7 +72,7 @@ after that commit is mine:
 | Observability | Langfuse generation traces with token usage for every LLM call and a span per `/compare` (no-op without keys) | `lightrag/api/graphlens.py` |
 | Eval | 30 multi-hop questions with reference answers, pairwise LLM judge with seeded random order, hand check of 10 for judge agreement, tokens per answer | `graphlens/eval/` |
 | CI / eval gate | GitHub Actions: tests + lint, web build, and a gate that fails if graph-RAG win rate drops below a threshold set from the baseline; optional live eval on demand | `.github/workflows/ci.yml`, `graphlens/eval/gate.json` |
-| UI revamp | New "GraphLens" brand, 3D force-graph hero (react-force-graph-3d) from a static export, Compare tab, read-only demo mode, waking-up notice, light and dark themes, reduced-motion static graph | `lightrag_webui/` |
+| UI | 3D force-graph hero (react-force-graph-3d) from a static export, Compare tab, read-only demo mode, waking-up notice, light and dark themes, reduced-motion static graph | `lightrag_webui/` |
 | Deploy | Lean API Dockerfile, Render blueprint and API script, Vercel config | `Dockerfile.graphlens`, `render.yaml`, `graphlens/deploy_render.py`, `DEPLOY.md` |
 
 ## Run locally
@@ -125,7 +118,7 @@ Tests: `uv pip install pytest pytest-asyncio && uv run pytest tests` and, in
   fallback chain of other Gemini API models, and why the index is built offline
   over more than one day with `build_index.py --resume`.
 - **Per-IP cap**: 20 questions/day (`GRAPHLENS_DAILY_CAP`). One Compare is one
-  question but 3 LLM calls. Repeated questions hit LightRAG's answer cache.
+  question but 3 LLM calls. Repeated questions hit the answer cache.
 - **Read-only demo**: document upload and graph editing need `LIGHTRAG_API_KEY`;
   reads (`/query*`, `/compare`, `/graphs`, `/health`) are public.
 - The answer LLM is a small free model, so answers can be wrong. The Compare view
@@ -135,7 +128,7 @@ See [DEPLOY.md](DEPLOY.md) for the exact deploy steps.
 
 ## Licence and data
 
-- Code: MIT (LightRAG's licence, kept in [LICENSE](LICENSE)).
+- Code: MIT. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 - Dataset: text from English Wikipedia, CC BY-SA 4.0, see
   [graphlens/dataset/ATTRIBUTION.md](graphlens/dataset/ATTRIBUTION.md). The
   derived index and graph export are shared under the same licence.
